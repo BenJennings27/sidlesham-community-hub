@@ -1,167 +1,664 @@
-# Sidlesham Community Hub — back office configuration
-#
-# This file decides what trustees can edit and what the fields are called.
-# Change REPO below to the GitHub repository once it exists.
+# Sidlesham Community Hub - back office configuration
+# Field labels here are what trustees see in the editor.
 
 backend:
   name: github
   repo: BenJennings27/sidlesham-community-hub
   branch: main
-
-media_folder: "public/images"
-public_folder: "/images"
-
-site_url: https://sidleshamcommunityhub.co.uk
-display_url: https://sidleshamcommunityhub.co.uk
+media_folder: public/images
+public_folder: /images
+site_url: https://sidleshamcommunityhub.netlify.app
+display_url: https://sidleshamcommunityhub.netlify.app
 logo_url: /logo-mark.svg
-
 collections:
-
-  # ---------------------------------------------------------------- settings
-  - name: settings
-    label: "Hall details"
-    files:
-      - name: site
-        label: "Contact details and the banner at the top of every page"
-        file: "src/data/site.json"
-        description: "Changing a phone number or email here updates it everywhere on the site."
-        fields:
-          - { name: name, label: "Site name", widget: string }
-          - { name: strapline, label: "Strapline under the name", widget: string }
-          - { name: addressLines, label: "Address", widget: list, field: { name: line, label: Line, widget: string } }
-          - { name: ownership, label: "Ownership line in the footer", widget: text }
-          - { name: bookingsPhone, label: "Bookings phone (as shown)", widget: string }
-          - { name: bookingsPhoneLink, label: "Bookings phone (no spaces, for the tap-to-call link)", widget: string }
-          - { name: bookingsEmail, label: "Bookings email", widget: string }
-          - { name: pricingName, label: "Pricing contact name and role", widget: string }
-          - { name: pricingPhone, label: "Pricing phone (as shown)", widget: string }
-          - { name: pricingPhoneLink, label: "Pricing phone (no spaces)", widget: string }
-          - { name: charityLine, label: "Charity registration line", widget: text }
-          - { name: fixturesUrl, label: "Football fixtures link (Parish Council page)", widget: string }
-          - name: announcement
-            label: "Green banner at the top of every page"
-            widget: object
-            fields:
-              - { name: show, label: "Show the banner", widget: boolean, default: true }
-              - { name: label, label: "Bold bit", widget: string }
-              - { name: text, label: "Message", widget: string }
-              - { name: linkText, label: "Link text", widget: string }
-              - { name: linkUrl, label: "Link goes to", widget: string }
-
-  # ---------------------------------------------------------------- news
-  - name: news
-    label: "News"
-    label_singular: "News post"
-    folder: "src/content/news"
-    create: true
-    slug: "{{slug}}"
-    extension: md
-    sortable_fields: [date, title]
+- name: settings
+  label: Hall details
+  files:
+  - name: site
+    label: Contact details and the banner at the top of every page
+    file: src/data/site.json
+    description: Changing a phone number or email here updates it everywhere on the site.
     fields:
-      - { name: title, label: Title, widget: string }
-      - { name: date, label: Date, widget: datetime, date_format: "DD/MM/YYYY", time_format: false, picker_utc: true }
-      - { name: summary, label: "Short summary (shown on the news list)", widget: text }
-      - { name: image, label: "Picture", widget: image, required: false }
-      - { name: draft, label: "Save as draft (not shown on the website)", widget: boolean, default: false }
-      - { name: body, label: "The post", widget: markdown }
-
-  # ---------------------------------------------------------------- timetable
-  - name: timetable
-    label: "What's On — weekly timetable"
-    label_singular: "Day"
-    folder: "src/content/timetable"
-    create: true
-    extension: json
-    format: json
-    identifier_field: day
-    sortable_fields: [order, day]
+    - name: name
+      label: Site name
+      widget: string
+    - name: strapline
+      label: Strapline under the name
+      widget: string
+    - name: addressLines
+      label: Address
+      widget: list
+      field:
+        name: line
+        label: Line
+        widget: string
+    - name: ownership
+      label: Ownership line in the footer
+      widget: text
+    - name: bookingsPhone
+      label: Bookings phone (as shown)
+      widget: string
+    - name: bookingsPhoneLink
+      label: Bookings phone (no spaces, for the tap-to-call link)
+      widget: string
+    - name: bookingsEmail
+      label: Bookings email
+      widget: string
+    - name: pricingName
+      label: Pricing contact name and role
+      widget: string
+    - name: pricingPhone
+      label: Pricing phone (as shown)
+      widget: string
+    - name: pricingPhoneLink
+      label: Pricing phone (no spaces)
+      widget: string
+    - name: charityLine
+      label: Charity registration line
+      widget: text
+    - name: fixturesUrl
+      label: Football fixtures link (Parish Council page)
+      widget: string
+    - name: announcement
+      label: Green banner at the top of every page
+      widget: object
+      fields:
+      - name: show
+        label: Show the banner
+        widget: boolean
+        default: true
+      - name: label
+        label: Bold bit
+        widget: string
+      - name: text
+        label: Message
+        widget: string
+      - name: linkText
+        label: Link text
+        widget: string
+      - name: linkUrl
+        label: Link goes to
+        widget: string
+- name: pages
+  label: Pages
+  files:
+  - name: home
+    label: Home page
+    file: src/content/pages/home.json
     fields:
-      - { name: day, label: Day, widget: string }
-      - { name: order, label: "Order (1 Monday … 7 Sunday)", widget: number, value_type: int }
-      - name: slots
-        label: "Activities on this day"
+    - &id001
+      name: title
+      label: Page title (browser tab and search results)
+      widget: string
+    - &id002
+      name: description
+      label: Search engine description
+      widget: text
+    - name: hero
+      label: Big picture at the top
+      widget: object
+      fields:
+      - name: image
+        label: Picture
+        widget: image
+      - name: imageAlt
+        label: Picture description (for screen readers)
+        widget: string
+      - name: eyebrow
+        label: Small line above the heading
+        widget: string
+      - name: heading
+        label: Heading
+        widget: string
+      - name: text
+        label: Wording
+        widget: text
+      - name: buttonOneLabel
+        label: First button wording
+        widget: string
+      - name: buttonOneUrl
+        label: First button goes to
+        widget: string
+      - name: buttonTwoLabel
+        label: Second button wording
+        widget: string
+      - name: buttonTwoUrl
+        label: Second button goes to
+        widget: string
+    - name: intro
+      label: '''What''s here'' introduction'
+      widget: object
+      fields:
+      - name: eyebrow
+        label: Small line above the heading
+        widget: string
+      - name: heading
+        label: Heading
+        widget: string
+      - name: lead
+        label: Wording
+        widget: text
+    - &id003
+      name: cards
+      label: Picture boxes
+      widget: list
+      label_singular: Box
+      summary: '{{fields.title}}'
+      fields:
+      - name: title
+        label: Heading
+        widget: string
+      - name: text
+        label: Wording
+        widget: text
+      - name: image
+        label: Picture
+        widget: image
+        required: false
+      - name: imageAlt
+        label: Picture description (for screen readers)
+        widget: string
+        required: false
+      - name: linkLabel
+        label: Link wording
+        widget: string
+        required: false
+      - name: linkUrl
+        label: Link goes to
+        widget: string
+        required: false
+    - name: weekly
+      label: '''Something every week'' strip'
+      widget: object
+      fields:
+      - name: eyebrow
+        label: Small line above the heading
+        widget: string
+      - name: heading
+        label: Heading
+        widget: string
+      - name: items
+        label: Days
         widget: list
+        summary: '{{fields.day}}'
         fields:
-          - { name: name, label: "Activity", widget: string }
-          - { name: detail, label: "Time, price, who to contact", widget: text }
-
-  # ---------------------------------------------------------------- rates
-  - name: rates
-    label: "Hire rates"
-    label_singular: "Rate table"
-    folder: "src/content/rates"
-    create: true
-    extension: json
-    format: json
-    identifier_field: heading
-    sortable_fields: [order, heading]
+        - name: day
+          label: Day
+          widget: string
+        - name: what
+          label: What's on
+          widget: string
+      - name: buttonLabel
+        label: Button wording
+        widget: string
+      - name: buttonUrl
+        label: Button goes to
+        widget: string
+      - name: image
+        label: Picture
+        widget: image
+        required: false
+      - name: imageAlt
+        label: Picture description
+        widget: string
+        required: false
+    - name: story
+      label: '''Our story'' section'
+      widget: object
+      fields:
+      - name: eyebrow
+        label: Small line above the heading
+        widget: string
+      - name: heading
+        label: Heading
+        widget: string
+      - name: paragraphOne
+        label: First paragraph
+        widget: text
+      - name: paragraphTwo
+        label: Second paragraph
+        widget: text
+        required: false
+      - name: buttonLabel
+        label: Button wording
+        widget: string
+      - name: buttonUrl
+        label: Button goes to
+        widget: string
+      - name: image
+        label: Picture
+        widget: image
+        required: false
+      - name: imageAlt
+        label: Picture description
+        widget: string
+        required: false
+    - name: cta
+      label: Green 'Hire the Hub' panel at the bottom
+      widget: object
+      fields:
+      - name: eyebrow
+        label: Small line above the heading
+        widget: string
+      - name: heading
+        label: Heading
+        widget: string
+      - name: text
+        label: Wording
+        widget: text
+      - name: buttonOneLabel
+        label: First button wording
+        widget: string
+      - name: buttonOneUrl
+        label: First button goes to
+        widget: string
+      - name: buttonTwoLabel
+        label: Second button wording
+        widget: string
+      - name: buttonTwoUrl
+        label: Second button goes to
+        widget: string
+      - name: findUsHeading
+        label: '''Find us'' heading'
+        widget: string
+      - name: findUsText
+        label: Directions
+        widget: text
+  - name: the_hub
+    label: The Hub page
+    file: src/content/pages/the-hub.json
     fields:
-      - { name: heading, label: "Table heading", widget: string }
-      - { name: order, label: "Position on the page", widget: number, value_type: int }
-      - name: rows
-        label: "Lines in this table"
+    - *id001
+    - *id002
+    - &id004
+      name: banner
+      label: Picture strip at the top
+      widget: object
+      fields:
+      - name: image
+        label: Picture
+        widget: image
+        required: false
+      - name: heading
+        label: Heading
+        widget: string
+      - name: intro
+        label: Line underneath
+        widget: text
+    - *id003
+    - &id005
+      name: extraSections
+      label: Sections below
+      widget: list
+      label_singular: Section
+      summary: '{{fields.heading}}'
+      fields:
+      - name: heading
+        label: Heading
+        widget: string
+      - name: body
+        label: Wording
+        widget: markdown
+      - name: buttonLabel
+        label: Button wording
+        widget: string
+        required: false
+      - name: buttonUrl
+        label: Button goes to
+        widget: string
+        required: false
+  - name: recreation_ground
+    label: Recreation Ground page
+    file: src/content/pages/recreation-ground.json
+    fields:
+    - *id001
+    - *id002
+    - *id004
+    - *id003
+    - *id005
+  - name: about
+    label: About page
+    file: src/content/pages/about.json
+    fields:
+    - *id001
+    - *id002
+    - *id004
+    - name: body
+      label: Main wording
+      widget: markdown
+    - name: aside
+      label: Box on the right
+      widget: object
+      fields:
+      - name: heading
+        label: Heading
+        widget: string
+      - name: text
+        label: Wording
+        widget: text
+      - name: buttonLabel
+        label: Button wording
+        widget: string
+        required: false
+      - name: buttonUrl
+        label: Button goes to
+        widget: string
+        required: false
+      - name: linksHeading
+        label: Links heading
+        widget: string
+        required: false
+      - name: links
+        label: Links
         widget: list
+        summary: '{{fields.label}}'
+        required: false
         fields:
-          - { name: item, label: "What is being hired", widget: string }
-          - { name: price, label: "Price", widget: string }
-
-  # ---------------------------------------------------------------- rooms
-  - name: rooms
-    label: "Rooms"
-    label_singular: "Room"
-    folder: "src/content/rooms"
-    create: true
-    extension: md
-    identifier_field: title
-    sortable_fields: [order, title]
+        - name: label
+          label: Wording
+          widget: string
+        - name: url
+          label: Goes to
+          widget: string
+  - name: contact
+    label: Contact page
+    file: src/content/pages/contact.json
     fields:
-      - { name: title, label: "Room name", widget: string }
-      - { name: description, label: "One-line description (used on search engines too)", widget: text }
-      - { name: bannerImage, label: "Banner picture", widget: image, required: false }
-      - { name: intro, label: "Opening paragraph", widget: text }
-      - { name: order, label: "Order in the menu", widget: number, value_type: int, default: 50 }
-      - name: facts
-        label: "At a glance"
-        widget: list
-        fields:
-          - { name: label, label: "Label", widget: string }
-          - { name: value, label: "Value", widget: string }
-      - { name: footnote, label: "Small print under the table", widget: text, required: false }
-      - { name: body, label: "Further description", widget: markdown }
-
-  # ---------------------------------------------------------------- trustees
-  - name: trustees
-    label: "Trustees"
-    label_singular: "Trustee"
-    folder: "src/content/trustees"
-    create: true
-    extension: json
-    format: json
-    identifier_field: name
-    sortable_fields: [order, name]
+    - *id001
+    - *id002
+    - *id004
+    - name: directions
+      label: Directions line under the contact details
+      widget: text
+    - name: mapQuery
+      label: Address the map points at
+      widget: string
+    - name: formHeading
+      label: Heading above the message form
+      widget: string
+    - name: formIntro
+      label: Wording above the message form
+      widget: markdown
+  - name: booking
+    label: Book a Room page
+    file: src/content/pages/booking.json
     fields:
-      - { name: name, label: Name, widget: string }
-      - { name: role, label: Role, widget: string }
-      - { name: phone, label: Phone, widget: string, required: false }
-      - { name: email, label: Email, widget: string, required: false }
-      - { name: order, label: "Order on the page", widget: number, value_type: int, default: 50 }
-
-  # ---------------------------------------------------------------- documents
-  - name: documents
-    label: "Documents — minutes and policies"
-    label_singular: "Document"
-    folder: "src/content/documents"
-    create: true
-    extension: json
-    format: json
-    identifier_field: title
-    sortable_fields: [order, title]
+    - *id001
+    - *id002
+    - *id004
+    - name: formHeading
+      label: Heading above the booking form
+      widget: string
+    - name: formNote
+      label: Small print under the form
+      widget: text
+    - name: asideHeading
+      label: Right-hand box heading
+      widget: string
+    - name: asideText
+      label: Right-hand box wording
+      widget: text
+    - name: beforeYouBookHeading
+      label: '''Before you book'' heading'
+      widget: string
+    - name: beforeYouBookLinks
+      label: '''Before you book'' links'
+      widget: list
+      summary: '{{fields.label}}'
+      required: false
+      fields:
+      - name: label
+        label: Wording
+        widget: string
+      - name: url
+        label: Goes to
+        widget: string
+  - name: privacy
+    label: Privacy page
+    file: src/content/pages/privacy.json
     fields:
-      - { name: title, label: "Document title", widget: string }
-      - name: group
-        label: "Which section it goes under"
-        widget: select
-        options: ["Minutes of meetings", "Annual General Meeting", "Governing documents"]
-      - { name: dateLabel, label: "Date shown on the left (e.g. Sept 2026)", widget: string }
-      - { name: file, label: "The PDF", widget: file, media_folder: "/public/documents", public_folder: "/documents" }
-      - { name: order, label: "Order within the section", widget: number, value_type: int, default: 50 }
+    - *id001
+    - *id002
+    - *id004
+    - name: body
+      label: Main wording
+      widget: markdown
+  - name: thanks
+    label: Thank you page (after a form is sent)
+    file: src/content/pages/thanks.json
+    fields:
+    - *id001
+    - *id002
+    - *id004
+    - name: body
+      label: Main wording
+      widget: markdown
+    - name: buttonLabel
+      label: Button wording
+      widget: string
+    - name: buttonUrl
+      label: Button goes to
+      widget: string
+  - name: not_found
+    label: Page not found (404)
+    file: src/content/pages/not-found.json
+    fields:
+    - *id001
+    - *id002
+    - *id004
+    - name: body
+      label: Main wording
+      widget: markdown
+    - name: buttonLabel
+      label: Button wording
+      widget: string
+    - name: buttonUrl
+      label: Button goes to
+      widget: string
+- name: news
+  label: News
+  label_singular: News post
+  folder: src/content/news
+  create: true
+  slug: '{{slug}}'
+  extension: md
+  sortable_fields:
+  - date
+  - title
+  fields:
+  - name: title
+    label: Title
+    widget: string
+  - name: date
+    label: Date
+    widget: datetime
+    date_format: DD/MM/YYYY
+    time_format: false
+    picker_utc: true
+  - name: summary
+    label: Short summary (shown on the news list)
+    widget: text
+  - name: image
+    label: Picture
+    widget: image
+    required: false
+  - name: draft
+    label: Save as draft (not shown on the website)
+    widget: boolean
+    default: false
+  - name: body
+    label: The post
+    widget: markdown
+- name: timetable
+  label: What's On - weekly timetable
+  label_singular: Day
+  folder: src/content/timetable
+  create: true
+  extension: json
+  format: json
+  identifier_field: day
+  sortable_fields:
+  - order
+  - day
+  fields:
+  - name: day
+    label: Day
+    widget: string
+  - name: order
+    label: Order (1 Monday ... 7 Sunday)
+    widget: number
+    value_type: int
+  - name: slots
+    label: Activities on this day
+    widget: list
+    summary: '{{fields.name}}'
+    fields:
+    - name: name
+      label: Activity
+      widget: string
+    - name: detail
+      label: Time, price, who to contact
+      widget: text
+- name: rates
+  label: Hire rates
+  label_singular: Rate table
+  folder: src/content/rates
+  create: true
+  extension: json
+  format: json
+  identifier_field: heading
+  sortable_fields:
+  - order
+  - heading
+  fields:
+  - name: heading
+    label: Table heading
+    widget: string
+  - name: order
+    label: Position on the page
+    widget: number
+    value_type: int
+  - name: rows
+    label: Lines in this table
+    widget: list
+    summary: '{{fields.item}}'
+    fields:
+    - name: item
+      label: What is being hired
+      widget: string
+    - name: price
+      label: Price
+      widget: string
+- name: rooms
+  label: Rooms
+  label_singular: Room
+  folder: src/content/rooms
+  create: true
+  extension: md
+  identifier_field: title
+  sortable_fields:
+  - order
+  - title
+  fields:
+  - name: title
+    label: Room name
+    widget: string
+  - name: description
+    label: One-line description (used on search engines too)
+    widget: text
+  - name: bannerImage
+    label: Banner picture
+    widget: image
+    required: false
+  - name: intro
+    label: Opening paragraph
+    widget: text
+  - name: order
+    label: Order in the menu
+    widget: number
+    value_type: int
+    default: 50
+  - name: facts
+    label: At a glance
+    widget: list
+    summary: '{{fields.label}}'
+    fields:
+    - name: label
+      label: Label
+      widget: string
+    - name: value
+      label: Value
+      widget: string
+  - name: footnote
+    label: Small print under the table
+    widget: text
+    required: false
+  - name: body
+    label: Further description
+    widget: markdown
+- name: trustees
+  label: Trustees
+  label_singular: Trustee
+  folder: src/content/trustees
+  create: true
+  extension: json
+  format: json
+  identifier_field: name
+  sortable_fields:
+  - order
+  - name
+  fields:
+  - name: name
+    label: Name
+    widget: string
+  - name: role
+    label: Role
+    widget: string
+  - name: phone
+    label: Phone
+    widget: string
+    required: false
+  - name: email
+    label: Email
+    widget: string
+    required: false
+  - name: order
+    label: Order on the page
+    widget: number
+    value_type: int
+    default: 50
+- name: documents
+  label: Documents - minutes and policies
+  label_singular: Document
+  folder: src/content/documents
+  create: true
+  extension: json
+  format: json
+  identifier_field: title
+  sortable_fields:
+  - order
+  - title
+  fields:
+  - name: title
+    label: Document title
+    widget: string
+  - name: group
+    label: Which section it goes under
+    widget: select
+    options:
+    - Minutes of meetings
+    - Annual General Meeting
+    - Governing documents
+  - name: dateLabel
+    label: Date shown on the left (e.g. Sept 2026)
+    widget: string
+  - name: file
+    label: The PDF
+    widget: file
+    media_folder: /public/documents
+    public_folder: /documents
+  - name: order
+    label: Order within the section
+    widget: number
+    value_type: int
+    default: 50

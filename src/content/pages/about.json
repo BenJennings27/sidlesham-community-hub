@@ -1,0 +1,35 @@
+{
+  "title": "About the SCA",
+  "description": "Sidlesham Community Association is the registered charity (1164569) that runs the Memorial Hall and Recreation Ground on behalf of Sidlesham Parish Council.",
+  "banner": {
+    "image": "/images/rec-tag-winter.webp",
+    "heading": "About the SCA",
+    "intro": "A charity run by local volunteers, looking after the Memorial Hall and Recreation Ground for the whole parish."
+  },
+  "body": "## Who we are\n\nSidlesham Community Association is a Charitable Incorporated Organisation, registered charity number 1164569, set up in 2015. Our purpose, in the words of our constitution, is to establish and run a village hall and to provide facilities for recreation, education and leisure for everyone who lives in the Parish of Sidlesham, whoever they are.\n\nThe Parish Council owns the Memorial Hall and the 8.61-acre Recreation Ground. The SCA operates and manages them under a rolling agreement, funded by hire income, the snack bar and fundraising events.\n\n## How the hall came back to life\n\nThe building started life as the football club's clubhouse. After years of neglect it reverted to the Parish Council, and the SCA was asked to take it on. During the pandemic the NHS rented the tired old building for vaccinations, and that income, matched by the Parish Council, paid for the start of the renovation.\n\nIt was a daunting job: substantial roof repairs, complete re-wiring, new doors and windows, a new main hall floor and stage, and a kitchen fitted out with a proper cooker, industrial dishwasher and extraction. Infinity FC, who wanted to make the pitches their home, put in a huge amount of work. Volunteers worked alongside professional trades throughout, and a few of them relaunched the snack bar before the building was even finished.\n\nThe renovated hall opened in spring 2023 with a gala concert and picnic to mark the Coronation. Since then it has hosted concerts, talks, drama, music, Pilates, socials, quiz nights, lunch clubs, Burns night and plenty of private hires.\n\n## Trustees\n\nThe SCA is run by a small board of volunteer trustees. [Meet the trustees](/trustees.html).",
+  "aside": {
+    "heading": "Get involved",
+    "text": "Everything here runs on volunteers: the snack bar, the grounds, events, maintenance and the committee. A couple of hours a month makes a real difference.",
+    "buttonLabel": "Volunteer with us",
+    "buttonUrl": "/contact.html",
+    "linksHeading": "Documents",
+    "links": [
+      {
+        "label": "SCA constitution (PDF)",
+        "url": "https://sidleshammemorialhall.co.uk/pdf/Constitution-Nov-2015.pdf"
+      },
+      {
+        "label": "AGM minutes, September 2025 (PDF)",
+        "url": "https://0nline.uk/filestore/12025110687105888832082718697/editor/pdf/agmsept2025.pdf"
+      },
+      {
+        "label": "AGM minutes, October 2024 (PDF)",
+        "url": "https://sidleshammemorialhall.co.uk/pdf/AGM-2024-Minutes.pdf"
+      },
+      {
+        "label": "Charity Commission register",
+        "url": "https://register-of-charities.charitycommission.gov.uk/en/charity-search/-/charity-details/5068970"
+      }
+    ]
+  }
+}

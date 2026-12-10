@@ -1,0 +1,16 @@
+---
+export interface Props { cards: any[] }
+const { cards } = Astro.props;
+---
+<div class="cards">
+  {cards.map(c => (
+    <article class="card">
+      {c.image && <img src={c.image} alt={c.imageAlt || ''} loading="lazy">}
+      <div class="card-body">
+        <h3>{c.title}</h3>
+        <p>{c.text}</p>
+        {c.linkLabel && c.linkUrl && <a href={c.linkUrl}>{c.linkLabel}</a>}
+      </div>
+    </article>
+  ))}
+</div>

@@ -17,6 +17,7 @@ content lives: it is now in `src/content/` and `src/data/`, and the CMS edits th
 | **News** | Posts, with picture and draft toggle. New section — didn't exist before. |
 | **What's On** | The weekly timetable, day by day, activity by activity. |
 | **Hire rates** | Every rate table and every line in them. |
+| **Pages** | Wording and pictures on all nine remaining pages: Home, The Hub, Recreation Ground, About, Contact, Book a Room, Privacy, Thank you, 404. |
 | **Rooms** | The four room pages: copy, "at a glance" facts, banner picture. |
 | **Trustees** | Names, roles, phone, email, order. |
 | **Documents** | Minutes, AGM papers and governing documents, with PDF upload. |

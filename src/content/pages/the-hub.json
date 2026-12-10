@@ -1,0 +1,65 @@
+{
+  "title": "The Hub",
+  "description": "The rooms inside Sidlesham Memorial Hall: Main Hall with stage, Villagers Bar, Downs View Room, Conference Room and the commercial kitchen.",
+  "banner": {
+    "image": "https://www.sidleshammemorialhall.co.uk/optimised/main-hall-2.webp",
+    "heading": "The Hub",
+    "intro": "Four rooms, a commercial kitchen, and the whole building when you need it."
+  },
+  "cards": [
+    {
+      "image": "https://www.sidleshammemorialhall.co.uk/optimised/main-hall-2.webp",
+      "imageAlt": "",
+      "title": "Main Hall",
+      "text": "19m × 9.5m with a stage and integral bar. Seats 140 for concerts, 100 for a wedding breakfast.",
+      "linkLabel": "Details",
+      "linkUrl": "/main-hall.html"
+    },
+    {
+      "image": "https://www.sidleshammemorialhall.co.uk/optimised/villagers-bar.webp",
+      "imageAlt": "",
+      "title": "Villagers Bar",
+      "text": "Our village pub, 11.4m × 5.7m. Parties of 30 to 60, linked to the Downs View Room.",
+      "linkLabel": "Details",
+      "linkUrl": "/villagers-bar.html"
+    },
+    {
+      "image": "https://www.sidleshammemorialhall.co.uk/optimised/downsview-room.webp",
+      "imageAlt": "",
+      "title": "Downs View Room",
+      "text": "13.4m × 5.7m with views over the pitches. Talks, socials, 30 to 60 guests.",
+      "linkLabel": "Details",
+      "linkUrl": "/downs-view-room.html"
+    },
+    {
+      "image": "https://www.sidleshammemorialhall.co.uk/optimised/img_1356.webp",
+      "imageAlt": "",
+      "title": "Conference Room",
+      "text": "3.7m × 3.7m for up to twelve. Wifi, AV equipment on request.",
+      "linkLabel": "Details",
+      "linkUrl": "/conference-room.html"
+    },
+    {
+      "image": "https://www.sidleshammemorialhall.co.uk/optimised/stock-frying-pan.webp",
+      "imageAlt": "",
+      "title": "Kitchen",
+      "text": "Range cooker, refrigeration, commercial dishwasher, cutlery and crockery. Included with Main Hall hire.",
+      "linkLabel": "Rates",
+      "linkUrl": "/hire.html"
+    },
+    {
+      "image": "",
+      "imageAlt": "",
+      "title": "Whole building",
+      "text": "Main Hall, both bar rooms, conference room and kitchen together. The simplest option for weddings and large events.",
+      "linkLabel": "Rates",
+      "linkUrl": "/hire.html"
+    }
+  ],
+  "extraSections": [
+    {
+      "heading": "Bar and licensing",
+      "body": "For a modest fee the SCA can run a cash bar for your event. Alternatively you can bring your own drink, subject to a corkage charge and compliance with licensing legislation. Ask when you book."
+    }
+  ]
+}

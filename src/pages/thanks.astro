@@ -1,16 +1,15 @@
 ---
 import Base from '../layouts/Base.astro';
+import Banner from '../components/Banner.astro';
+import Prose from '../components/Prose.astro';
+import p from '../content/pages/thanks.json';
+import site from '../data/site.json';
 ---
-<Base title="Thanks, we've got your message" description="Your message has been sent to Sidlesham Community Association." ogImage="https://sidleshamcommunityhub.co.uk/wp-content/uploads/2026/06/7663_img_1367.webp" path="/thanks.html">
-<section class="banner">
-  <img src="https://sidleshamcommunityhub.co.uk/wp-content/uploads/2026/06/7663_img_1367.webp" alt="">
-  <div class="wrap">
-    <h1>Thank you</h1>
-    <p>A volunteer will come back to you, usually within a couple of days.</p>
-  </div>
-</section>
-<section class="section"><div class="wrap">
-  <p>If it's urgent, call <a href="tel:07337435146">07337 435146</a>.</p>
-  <a class="btn btn-outline" href="/index.html">Back to the home page</a>
-</div></section>
+<Base title={p.title} description={p.description} ogImage={p.banner.image} path="/thanks.html">
+  <Banner image={p.banner.image} heading={p.banner.heading} intro={p.banner.intro} />
+  <section class="section"><div class="wrap">
+    <Prose text={p.body} />
+    <p>Bookings: <a href={`tel:${site.bookingsPhoneLink}`}>{site.bookingsPhone}</a></p>
+    {p.buttonLabel && <a class="btn btn-outline" href={p.buttonUrl}>{p.buttonLabel}</a>}
+  </div></section>
 </Base>

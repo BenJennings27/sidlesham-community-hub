@@ -1,0 +1,12 @@
+{
+  "title": "Thanks, we've got your message",
+  "description": "Your message has been sent to Sidlesham Community Association.",
+  "banner": {
+    "image": "/images/rec-group.webp",
+    "heading": "Thank you",
+    "intro": "A volunteer will come back to you, usually within a couple of days."
+  },
+  "body": "If it's urgent, please call the bookings number.",
+  "buttonLabel": "Back to the home page",
+  "buttonUrl": "/index.html"
+}

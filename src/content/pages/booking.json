@@ -1,0 +1,28 @@
+{
+  "title": "Book a Room",
+  "description": "Send a booking enquiry for Sidlesham Memorial Hall: the Main Hall, Villagers Bar, Downs View Room or Conference Room.",
+  "banner": {
+    "image": "https://www.sidleshammemorialhall.co.uk/optimised/main-hall-2.webp",
+    "heading": "Book a Room",
+    "intro": "Tell us what you have in mind and we'll confirm the date and the price."
+  },
+  "formHeading": "Booking enquiry",
+  "formNote": "This is an enquiry, not a confirmed booking. We'll check availability and come back to you with a price.",
+  "asideHeading": "Prefer to talk?",
+  "asideText": "Our bookings trustee will get back to you.",
+  "beforeYouBookHeading": "Before you book",
+  "beforeYouBookLinks": [
+    {
+      "label": "Hire rates",
+      "url": "/hire.html"
+    },
+    {
+      "label": "Room sizes and capacities",
+      "url": "/the-hub.html"
+    },
+    {
+      "label": "Regular bookings already in the diary",
+      "url": "/whats-on.html"
+    }
+  ]
+}

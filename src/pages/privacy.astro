@@ -1,23 +1,10 @@
 ---
 import Base from '../layouts/Base.astro';
+import Banner from '../components/Banner.astro';
+import Prose from '../components/Prose.astro';
+import p from '../content/pages/privacy.json';
 ---
-<Base title="Privacy" description="How Sidlesham Community Association uses the information you give us through this website." ogImage="https://www.sidleshammemorialhall.co.uk/optimised/apple-orchard.webp" path="/privacy.html">
-<section class="banner">
-  <img src="https://www.sidleshammemorialhall.co.uk/optimised/apple-orchard.webp" alt="">
-  <div class="wrap">
-    <h1>Privacy</h1>
-    <p>What we collect, why, and how long we keep it.</p>
-  </div>
-</section>
-<section class="section"><div class="wrap legal">
-  <p>Sidlesham Community Association (registered charity 1164569) is the data controller for this website.</p>
-  <h2>What we collect</h2>
-  <p>When you send a booking enquiry or message, we keep the details you give us (name, contact details and what you've told us about your event) so we can reply and manage your booking. We don't use these details for anything else, and we don't share them with anyone except where the law requires it.</p>
-  <h2>Cookies and analytics</h2>
-  <p>This site sets no cookies of its own and uses no advertising or tracking. The embedded Google map is provided by Google, whose own privacy policy applies when you interact with it.</p>
-  <h2>How long we keep it</h2>
-  <p>Booking records are kept for the current and previous financial year for our accounts, then deleted. Enquiries that don't lead to a booking are deleted within twelve months.</p>
-  <h2>Your rights</h2>
-  <p>You can ask to see, correct or delete the information we hold about you at any time by emailing <a href="mailto:alison.tupper@yahoo.co.uk">alison.tupper@yahoo.co.uk</a>.</p>
-</div></section>
+<Base title={p.title} description={p.description} ogImage={p.banner.image} path="/privacy.html">
+  <Banner image={p.banner.image} heading={p.banner.heading} intro={p.banner.intro} />
+  <section class="section"><div class="wrap legal"><Prose text={p.body} /></div></section>
 </Base>

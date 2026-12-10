@@ -1,0 +1,12 @@
+{
+  "title": "Page not found",
+  "description": "That page doesn't exist. Try the menu, or head back to the home page.",
+  "banner": {
+    "image": "",
+    "heading": "Page not found",
+    "intro": "That page doesn't exist any more, or the address was mistyped."
+  },
+  "body": "Try the menu at the top, or go back to the home page.",
+  "buttonLabel": "Back to the home page",
+  "buttonUrl": "/index.html"
+}

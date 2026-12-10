@@ -1,0 +1,13 @@
+{
+  "title": "Contact",
+  "description": "Contact Sidlesham Community Hub: Sidlesham Memorial Hall, Selsey Road, Sidlesham, Chichester PO20 7RD.",
+  "banner": {
+    "image": "/images/rec-tag.webp",
+    "heading": "Contact",
+    "intro": "Bookings, volunteering, the snack bar, or just a question."
+  },
+  "directions": "We're on the B2145 Selsey Road between Chichester and Selsey, with free parking on site.",
+  "mapQuery": "Sidlesham Memorial Hall, Selsey Road, Sidlesham, Chichester PO20 7RD",
+  "formHeading": "Send us a message",
+  "formIntro": "For room hire, use the [booking form](/booking.html) so we get all the details in one go."
+}

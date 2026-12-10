@@ -1,42 +1,42 @@
 ---
 import Base from '../layouts/Base.astro';
+import Banner from '../components/Banner.astro';
+import Prose from '../components/Prose.astro';
+import p from '../content/pages/contact.json';
+import site from '../data/site.json';
+const mapSrc = `https://www.google.com/maps?q=${encodeURIComponent(p.mapQuery)}&output=embed`;
 ---
-<Base title="Contact" description="Contact Sidlesham Community Hub: Sidlesham Memorial Hall, Selsey Road, Sidlesham, Chichester PO20 7RD. Bookings 07337 435146." ogImage="https://sidleshamcommunityhub.co.uk/wp-content/uploads/2026/06/7663_img_1367.webp" path="/contact.html">
-<section class="banner">
-  <img src="https://sidleshamcommunityhub.co.uk/wp-content/uploads/2026/06/7663_img_1367.webp" alt="">
-  <div class="wrap">
-    <h1>Contact</h1>
-    <p>Bookings, volunteering, the snack bar, or just a question.</p>
-  </div>
-</section>
-<section class="section">
-  <div class="wrap contact-grid">
-    <div>
-      <ul class="contact-list">
-        <li><strong>Address</strong>Sidlesham Memorial Hall, Selsey Road, Sidlesham, Chichester PO20 7RD</li>
-        <li><strong>Bookings</strong><a href="tel:07337435146">07337 435146</a></li>
-        <li><strong>Pricing (Norman Robson, Treasurer)</strong><a href="tel:07815811312">07815 811312</a></li>
-        <li><strong>Email</strong><a href="mailto:alison.tupper@yahoo.co.uk">alison.tupper@yahoo.co.uk</a></li>
-      </ul>
-      <p class="small">We're on the B2145 Selsey Road between Chichester and Selsey, with free parking on site.</p>
-      <iframe class="map" title="Map showing Sidlesham Memorial Hall" loading="lazy" src="https://www.google.com/maps?q=Sidlesham+Memorial+Hall,+Selsey+Road,+Sidlesham,+Chichester+PO20+7RD&output=embed"></iframe>
+<Base title={p.title} description={p.description} ogImage={p.banner.image} path="/contact.html">
+  <Banner image={p.banner.image} heading={p.banner.heading} intro={p.banner.intro} />
+  <section class="section">
+    <div class="wrap contact-grid">
+      <div>
+        <ul class="contact-list">
+          <li><strong>Address</strong>{site.addressLines.join(', ')}</li>
+          <li><strong>Bookings</strong><a href={`tel:${site.bookingsPhoneLink}`}>{site.bookingsPhone}</a></li>
+          <li><strong>Pricing ({site.pricingName})</strong><a href={`tel:${site.pricingPhoneLink}`}>{site.pricingPhone}</a></li>
+          <li><strong>Email</strong><a href={`mailto:${site.bookingsEmail}`}>{site.bookingsEmail}</a></li>
+        </ul>
+        <p class="small">{p.directions}</p>
+        <iframe class="map" title="Map showing Sidlesham Memorial Hall" loading="lazy" src={mapSrc}></iframe>
+      </div>
+      <div>
+        <h2>{p.formHeading}</h2>
+        <Prose text={p.formIntro} />
+        <!-- Netlify form. Do not change the field names; submissions are matched on them. -->
+        <form name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="/thanks.html">
+          <input type="hidden" name="form-name" value="contact">
+          <p hidden><label>Leave blank: <input name="bot-field"></label></p>
+          <div><label for="name">Your name</label><input id="name" name="name" required autocomplete="name"></div>
+          <div><label for="email">Email</label><input id="email" name="email" type="email" required autocomplete="email"></div>
+          <div><label for="topic">What's it about?</label>
+            <select id="topic" name="topic">
+              <option>Volunteering</option><option>Running a class or club here</option><option>Football pitches</option><option>Snack bar</option><option>Something else</option>
+            </select></div>
+          <div><label for="message">Message</label><textarea id="message" name="message" required></textarea></div>
+          <button class="btn btn-primary" type="submit">Send message</button>
+        </form>
+      </div>
     </div>
-    <div>
-      <h2>Send us a message</h2>
-      <p>For room hire, use the <a href="/booking.html">booking form</a> so we get all the details in one go.</p>
-      <form name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="/thanks.html">
-        <input type="hidden" name="form-name" value="contact">
-        <p hidden><label>Leave blank: <input name="bot-field"></label></p>
-        <div><label for="name">Your name</label><input id="name" name="name" required autocomplete="name"></div>
-        <div><label for="email">Email</label><input id="email" name="email" type="email" required autocomplete="email"></div>
-        <div><label for="topic">What's it about?</label>
-          <select id="topic" name="topic">
-            <option>Volunteering</option><option>Running a class or club here</option><option>Football pitches</option><option>Snack bar</option><option>Something else</option>
-          </select></div>
-        <div><label for="message">Message</label><textarea id="message" name="message" required></textarea></div>
-        <button class="btn btn-primary" type="submit">Send message</button>
-      </form>
-    </div>
-  </div>
-</section>
+  </section>
 </Base>

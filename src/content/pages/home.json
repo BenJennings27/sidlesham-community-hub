@@ -1,0 +1,125 @@
+{
+  "title": "Sidlesham Memorial Hall and Recreation Ground",
+  "description": "Sidlesham Community Hub: the village's Memorial Hall and Recreation Ground on Selsey Road, run by volunteers. Hall and room hire, football pitches, playground, outdoor gym, bar and café.",
+  "hero": {
+    "image": "/images/hero.jpg",
+    "imageAlt": "Sidlesham Memorial Hall on a sunny day",
+    "eyebrow": "Sidlesham, West Sussex",
+    "heading": "Your village hall, pitches and playground",
+    "text": "The Memorial Hall and Recreation Ground on Selsey Road: a hall with a stage, a village bar, meeting rooms, football pitches and an orchard. Run by volunteers, for everyone in the parish.",
+    "buttonOneLabel": "Explore the Hub",
+    "buttonOneUrl": "/the-hub.html",
+    "buttonTwoLabel": "What's on",
+    "buttonTwoUrl": "/whats-on.html"
+  },
+  "intro": {
+    "eyebrow": "What's here",
+    "heading": "One site, something for everyone",
+    "lead": "Inside, four rooms and a commercial kitchen. Outside, eight and a half acres of pitches, play and green space. All of it looked after by local volunteers."
+  },
+  "cards": [
+    {
+      "image": "https://www.sidleshammemorialhall.co.uk/optimised/main-hall-2.webp",
+      "imageAlt": "The Main Hall",
+      "title": "Main Hall",
+      "text": "A 140-seat hall with a proper stage, LED lighting and its own bar. Concerts, drama, weddings, parties, classes.",
+      "linkLabel": "Main Hall",
+      "linkUrl": "/main-hall.html"
+    },
+    {
+      "image": "https://www.sidleshammemorialhall.co.uk/optimised/villagers-bar.webp",
+      "imageAlt": "The Villagers Bar",
+      "title": "Villagers Bar",
+      "text": "Sidlesham's village pub, with open mic on the second Friday of the month. Available for private hire.",
+      "linkLabel": "Villagers Bar",
+      "linkUrl": "/villagers-bar.html"
+    },
+    {
+      "image": "https://www.sidleshammemorialhall.co.uk/optimised/downsview-room.webp",
+      "imageAlt": "The Downs View Room",
+      "title": "Downs View Room",
+      "text": "A bright room with views over the pitches, linked to the bar. Talks, socials and celebrations for 30 to 60.",
+      "linkLabel": "Downs View Room",
+      "linkUrl": "/downs-view-room.html"
+    },
+    {
+      "image": "https://www.sidleshammemorialhall.co.uk/optimised/home-game.webp",
+      "imageAlt": "A home match on the main pitch",
+      "title": "Football pitches",
+      "text": "Full-size and junior pitches with modern changing rooms. Home to Infinity FC.",
+      "linkLabel": "Recreation Ground",
+      "linkUrl": "/recreation-ground.html"
+    },
+    {
+      "image": "https://www.sidleshammemorialhall.co.uk/optimised/panoramic-playground.webp",
+      "imageAlt": "The children's playground",
+      "title": "Playground and outdoor gym",
+      "text": "A fenced play area with a zip wire, and free-to-use gym equipment, open every day.",
+      "linkLabel": "Recreation Ground",
+      "linkUrl": "/recreation-ground.html"
+    },
+    {
+      "image": "https://www.sidleshammemorialhall.co.uk/optimised/hot-dog-stock.webp",
+      "imageAlt": "The snack bar",
+      "title": "Snack bar and orchard",
+      "text": "Refreshments on match days and busy afternoons, and a community orchard tended by volunteers.",
+      "linkLabel": "Recreation Ground",
+      "linkUrl": "/recreation-ground.html"
+    }
+  ],
+  "weekly": {
+    "eyebrow": "What's on",
+    "heading": "Something every week",
+    "items": [
+      {
+        "day": "Tuesday",
+        "what": "Community Forum, fortnightly"
+      },
+      {
+        "day": "Wednesday",
+        "what": "Singing lessons"
+      },
+      {
+        "day": "Thursday",
+        "what": "Art classes; Infinity FC inclusive football"
+      },
+      {
+        "day": "Friday",
+        "what": "Adult art; open mic on the second Friday"
+      },
+      {
+        "day": "Saturday",
+        "what": "Infinity FC home matches"
+      },
+      {
+        "day": "Sunday",
+        "what": "Manhood Classic Cars, third Sunday"
+      }
+    ],
+    "buttonLabel": "Full timetable and events",
+    "buttonUrl": "/whats-on.html",
+    "image": "https://www.sidleshammemorialhall.co.uk/optimised/villagers-bar.webp",
+    "imageAlt": "The Villagers Bar"
+  },
+  "story": {
+    "eyebrow": "Our story",
+    "heading": "An old clubhouse, brought back to life",
+    "paragraphOne": "The Memorial Hall began as the football club's clubhouse and had fallen into disrepair. Between 2021 and 2023 the Sidlesham Community Association, the Parish Council and a team of volunteers rebuilt it: a new roof, wiring, floor and stage, and a commercial kitchen. It reopened in spring 2023 with a Coronation gala concert.",
+    "paragraphTwo": "Every hire and every cup of tea at the snack bar goes back into keeping it open.",
+    "buttonLabel": "About the SCA",
+    "buttonUrl": "/about.html",
+    "image": "/images/rec-group.webp",
+    "imageAlt": "Villagers gathered on the recreation ground after a community game"
+  },
+  "cta": {
+    "eyebrow": "Hire the Hub",
+    "heading": "Planning an event or starting a class?",
+    "text": "Rooms from £15 an hour for local groups. The Main Hall includes the commercial kitchen, and the SCA can run a bar. Our bookings trustee will confirm the date and price.",
+    "buttonOneLabel": "Book a room",
+    "buttonOneUrl": "/booking.html",
+    "buttonTwoLabel": "See hire rates",
+    "buttonTwoUrl": "/hire.html",
+    "findUsHeading": "Find us",
+    "findUsText": "On the B2145 between Chichester and Selsey, with free parking on site."
+  }
+}
