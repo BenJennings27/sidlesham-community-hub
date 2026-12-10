@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://sidleshamcommunityhub.co.uk/sitemap.xml

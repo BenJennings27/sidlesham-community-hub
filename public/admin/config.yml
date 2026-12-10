@@ -1,0 +1,167 @@
+# Sidlesham Community Hub — back office configuration
+#
+# This file decides what trustees can edit and what the fields are called.
+# Change REPO below to the GitHub repository once it exists.
+
+backend:
+  name: github
+  repo: BenJennings27/sidlesham-community-hub
+  branch: main
+
+media_folder: "public/images"
+public_folder: "/images"
+
+site_url: https://sidleshamcommunityhub.co.uk
+display_url: https://sidleshamcommunityhub.co.uk
+logo_url: /logo-mark.svg
+
+collections:
+
+  # ---------------------------------------------------------------- settings
+  - name: settings
+    label: "Hall details"
+    files:
+      - name: site
+        label: "Contact details and the banner at the top of every page"
+        file: "src/data/site.json"
+        description: "Changing a phone number or email here updates it everywhere on the site."
+        fields:
+          - { name: name, label: "Site name", widget: string }
+          - { name: strapline, label: "Strapline under the name", widget: string }
+          - { name: addressLines, label: "Address", widget: list, field: { name: line, label: Line, widget: string } }
+          - { name: ownership, label: "Ownership line in the footer", widget: text }
+          - { name: bookingsPhone, label: "Bookings phone (as shown)", widget: string }
+          - { name: bookingsPhoneLink, label: "Bookings phone (no spaces, for the tap-to-call link)", widget: string }
+          - { name: bookingsEmail, label: "Bookings email", widget: string }
+          - { name: pricingName, label: "Pricing contact name and role", widget: string }
+          - { name: pricingPhone, label: "Pricing phone (as shown)", widget: string }
+          - { name: pricingPhoneLink, label: "Pricing phone (no spaces)", widget: string }
+          - { name: charityLine, label: "Charity registration line", widget: text }
+          - { name: fixturesUrl, label: "Football fixtures link (Parish Council page)", widget: string }
+          - name: announcement
+            label: "Green banner at the top of every page"
+            widget: object
+            fields:
+              - { name: show, label: "Show the banner", widget: boolean, default: true }
+              - { name: label, label: "Bold bit", widget: string }
+              - { name: text, label: "Message", widget: string }
+              - { name: linkText, label: "Link text", widget: string }
+              - { name: linkUrl, label: "Link goes to", widget: string }
+
+  # ---------------------------------------------------------------- news
+  - name: news
+    label: "News"
+    label_singular: "News post"
+    folder: "src/content/news"
+    create: true
+    slug: "{{slug}}"
+    extension: md
+    sortable_fields: [date, title]
+    fields:
+      - { name: title, label: Title, widget: string }
+      - { name: date, label: Date, widget: datetime, date_format: "DD/MM/YYYY", time_format: false, picker_utc: true }
+      - { name: summary, label: "Short summary (shown on the news list)", widget: text }
+      - { name: image, label: "Picture", widget: image, required: false }
+      - { name: draft, label: "Save as draft (not shown on the website)", widget: boolean, default: false }
+      - { name: body, label: "The post", widget: markdown }
+
+  # ---------------------------------------------------------------- timetable
+  - name: timetable
+    label: "What's On — weekly timetable"
+    label_singular: "Day"
+    folder: "src/content/timetable"
+    create: true
+    extension: json
+    format: json
+    identifier_field: day
+    sortable_fields: [order, day]
+    fields:
+      - { name: day, label: Day, widget: string }
+      - { name: order, label: "Order (1 Monday … 7 Sunday)", widget: number, value_type: int }
+      - name: slots
+        label: "Activities on this day"
+        widget: list
+        fields:
+          - { name: name, label: "Activity", widget: string }
+          - { name: detail, label: "Time, price, who to contact", widget: text }
+
+  # ---------------------------------------------------------------- rates
+  - name: rates
+    label: "Hire rates"
+    label_singular: "Rate table"
+    folder: "src/content/rates"
+    create: true
+    extension: json
+    format: json
+    identifier_field: heading
+    sortable_fields: [order, heading]
+    fields:
+      - { name: heading, label: "Table heading", widget: string }
+      - { name: order, label: "Position on the page", widget: number, value_type: int }
+      - name: rows
+        label: "Lines in this table"
+        widget: list
+        fields:
+          - { name: item, label: "What is being hired", widget: string }
+          - { name: price, label: "Price", widget: string }
+
+  # ---------------------------------------------------------------- rooms
+  - name: rooms
+    label: "Rooms"
+    label_singular: "Room"
+    folder: "src/content/rooms"
+    create: true
+    extension: md
+    identifier_field: title
+    sortable_fields: [order, title]
+    fields:
+      - { name: title, label: "Room name", widget: string }
+      - { name: description, label: "One-line description (used on search engines too)", widget: text }
+      - { name: bannerImage, label: "Banner picture", widget: image, required: false }
+      - { name: intro, label: "Opening paragraph", widget: text }
+      - { name: order, label: "Order in the menu", widget: number, value_type: int, default: 50 }
+      - name: facts
+        label: "At a glance"
+        widget: list
+        fields:
+          - { name: label, label: "Label", widget: string }
+          - { name: value, label: "Value", widget: string }
+      - { name: footnote, label: "Small print under the table", widget: text, required: false }
+      - { name: body, label: "Further description", widget: markdown }
+
+  # ---------------------------------------------------------------- trustees
+  - name: trustees
+    label: "Trustees"
+    label_singular: "Trustee"
+    folder: "src/content/trustees"
+    create: true
+    extension: json
+    format: json
+    identifier_field: name
+    sortable_fields: [order, name]
+    fields:
+      - { name: name, label: Name, widget: string }
+      - { name: role, label: Role, widget: string }
+      - { name: phone, label: Phone, widget: string, required: false }
+      - { name: email, label: Email, widget: string, required: false }
+      - { name: order, label: "Order on the page", widget: number, value_type: int, default: 50 }
+
+  # ---------------------------------------------------------------- documents
+  - name: documents
+    label: "Documents — minutes and policies"
+    label_singular: "Document"
+    folder: "src/content/documents"
+    create: true
+    extension: json
+    format: json
+    identifier_field: title
+    sortable_fields: [order, title]
+    fields:
+      - { name: title, label: "Document title", widget: string }
+      - name: group
+        label: "Which section it goes under"
+        widget: select
+        options: ["Minutes of meetings", "Annual General Meeting", "Governing documents"]
+      - { name: dateLabel, label: "Date shown on the left (e.g. Sept 2026)", widget: string }
+      - { name: file, label: "The PDF", widget: file, media_folder: "/public/documents", public_folder: "/documents" }
+      - { name: order, label: "Order within the section", widget: number, value_type: int, default: 50 }

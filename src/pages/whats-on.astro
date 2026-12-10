@@ -1,0 +1,42 @@
+---
+import { getCollection, render } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import Banner from '../components/Banner.astro';
+import site from '../data/site.json';
+
+const days = (await getCollection('timetable')).sort((a,b)=>a.data.order-b.data.order);
+---
+<Base title="What's On" description="Regular classes, clubs and sport at Sidlesham Community Hub, with football fixtures at the Recreation Ground." ogImage="/images/rec-tag.webp" path="/whats-on.html">
+  <Banner image="/images/rec-tag.webp" heading="What's On"
+          intro="Regular groups every week, plus concerts, talks, quiz nights and socials through the year." />
+  <section class="section">
+    <div class="wrap two-col">
+      <div>
+        <h2>Every week</h2>
+        <ul class="week">
+          {days.map(d => (
+            <li>
+              <div class="day">{d.data.day}</div>
+              <div>
+                {d.data.slots.map(s => (
+                  <div class="slot"><strong>{s.name}</strong><span>{s.detail}</span></div>
+                ))}
+              </div>
+            </li>
+          ))}
+        </ul>
+        <p class="small">Want to run a class or club here? Short lets start at £15 an hour. <a href="/booking.html">Get in touch</a>.</p>
+      </div>
+      <div>
+        <h2>Football at the Recreation Ground</h2>
+        <p>The pitches are home to Infinity FC, Emsworth Town, Chichester City Girls U14 to U16 and Paulsgrove Athletic U13, with home matches most weekends through the season.</p>
+        <p>Fixtures are kept up to date by the Parish Council:</p>
+        <p><a class="btn btn-outline" href={site.fixturesUrl}>Football fixtures 2026/27</a></p>
+        <h3 style="margin-top:2rem">Inclusive football for all</h3>
+        <p>Infinity FC run inclusive football every Thursday from 5pm to 6pm. It is fun and supportive, open to all abilities and ages, and builds skills and confidence with qualified and caring coaches.</p>
+        <p>To join, please register, or email <a href="mailto:infinityfcevents@gmail.com">infinityfcevents@gmail.com</a> for information.</p>
+        <p class="small">Planning an event of your own? <a href="/booking.html">Send a booking enquiry</a> and we will confirm availability.</p>
+      </div>
+    </div>
+  </section>
+</Base>

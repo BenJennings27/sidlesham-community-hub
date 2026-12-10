@@ -1,0 +1,11 @@
+---
+export interface Props { image?: string; heading: string; intro?: string; }
+const { image, heading, intro } = Astro.props;
+---
+<section class="banner">
+  {image && <img src={image} alt="">}
+  <div class="wrap">
+    <h1>{heading}</h1>
+    {intro && <p>{intro}</p>}
+  </div>
+</section>

@@ -1,0 +1,18 @@
+{
+  "day": "Thursday",
+  "order": 4,
+  "slots": [
+    {
+      "name": "Anita's after-school art class",
+      "detail": "3.30pm to 4.30pm, £7. Contact Anita, 07801 816625."
+    },
+    {
+      "name": "Infinity FC inclusive football for all",
+      "detail": "5pm to 6pm. Fun and supportive, for all abilities and ages, building skills and confidence with qualified and caring coaches. To register or for information email infinityfcevents@gmail.com."
+    },
+    {
+      "name": "Anita's evening art class",
+      "detail": "6.40pm to 8.30pm, bar open. Contact Anita, 07801 816625."
+    }
+  ]
+}

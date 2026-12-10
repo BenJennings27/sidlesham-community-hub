@@ -1,0 +1,20 @@
+---
+import { getCollection, render } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import Banner from '../../components/Banner.astro';
+
+export async function getStaticPaths() {
+  const posts = await getCollection('news', ({data}) => !data.draft);
+  return posts.map(p => ({ params: { slug: p.id }, props: { post: p } }));
+}
+const { post } = Astro.props;
+const { Content } = await render(post);
+const fmt = (d) => d.toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric'});
+---
+<Base title={post.data.title} description={post.data.summary} ogImage={post.data.image} path={`/news/${post.id}.html`}>
+  <Banner image={post.data.image} heading={post.data.title} intro={fmt(post.data.date)} />
+  <section class="section"><div class="wrap legal">
+    <Content />
+    <p style="margin-top:2rem"><a class="btn btn-outline" href="/news.html">All news</a></p>
+  </div></section>
+</Base>

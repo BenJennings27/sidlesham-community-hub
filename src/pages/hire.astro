@@ -1,0 +1,34 @@
+---
+import { getCollection, render } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import Banner from '../components/Banner.astro';
+import site from '../data/site.json';
+
+const tables = (await getCollection('rates')).sort((a,b)=>a.data.order-b.data.order);
+---
+<Base title="Hire & Rates" description="How to hire Sidlesham Memorial Hall and the full rate card: Main Hall, Villagers Bar, Downs View Room, whole building, football pitches, short lets and weekend hire." ogImage="https://www.sidleshammemorialhall.co.uk/optimised/main-hall-2.webp" path="/hire.html">
+  <Banner image="https://www.sidleshammemorialhall.co.uk/optimised/main-hall-2.webp" heading="Hire &amp; Rates"
+          intro="Community rates for local groups, with the whole building available for larger events." />
+  <section class="section">
+    <div class="wrap">
+      <h2>How to book</h2>
+      <p>Send a <a href="/booking.html">booking enquiry</a> or call <a href={`tel:${site.bookingsPhoneLink}`}>{site.bookingsPhone}</a> with your date, times and what you have planned. We'll check the diary and confirm the price. Payment is taken when the booking is confirmed; a deposit is normally required unless you're known to a trustee, and a refundable damage and heating deposit may be requested for larger parties.</p>
+      <div class="notice" style="margin-top:2rem"><p>Prices are for guidance and don't constitute an offer; terms and conditions apply. Rates below are for local and community use. Commercial and corporate hires carry a 33% surcharge. Special hire deals are often available, so do ask.</p></div>
+      <div class="rates-grid">
+        {tables.map(t => (
+          <table class="rates">
+            <thead><tr><th colspan="2">{t.data.heading}</th></tr></thead>
+            <tbody>
+              {t.data.rows.map(r => <tr><td>{r.item}</td><td>{r.price}</td></tr>)}
+            </tbody>
+          </table>
+        ))}
+      </div>
+      <p class="small">Refreshments are available for football fixtures and training. See the <a href="/recreation-ground.html">Recreation Ground</a> page for the clubs who play here.</p>
+      <h2 style="margin-top:2rem">Bar</h2>
+      <p>For a modest fee the SCA can provide a cash bar. Alternatively, bring your own drink, subject to a corkage charge and compliance with licensing legislation.</p>
+      <p>Questions about pricing: {site.pricingName}, on <a href={`tel:${site.pricingPhoneLink}`}>{site.pricingPhone}</a>.</p>
+      <a class="btn btn-primary" href="/booking.html">Book a room</a>
+    </div>
+  </section>
+</Base>

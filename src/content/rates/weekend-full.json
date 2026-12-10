@@ -1,0 +1,14 @@
+{
+  "heading": "Weekend, Friday to 5pm Sunday",
+  "order": 8,
+  "rows": [
+    {
+      "item": "Main Hall, including kitchen",
+      "price": "£350"
+    },
+    {
+      "item": "Whole building",
+      "price": "£500"
+    }
+  ]
+}

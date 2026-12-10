@@ -1,0 +1,47 @@
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+[[redirects]]
+  from = "/main-hall/"
+  to = "/main-hall.html"
+  status = 301
+[[redirects]]
+  from = "/committee-room/"
+  to = "/conference-room.html"
+  status = 301
+[[redirects]]
+  from = "/downsview-room/"
+  to = "/downs-view-room.html"
+  status = 301
+[[redirects]]
+  from = "/about/"
+  to = "/about.html"
+  status = 301
+[[redirects]]
+  from = "/team/"
+  to = "/trustees.html"
+  status = 301
+[[redirects]]
+  from = "/contact/"
+  to = "/contact.html"
+  status = 301
+[[redirects]]
+  from = "/calendar/*"
+  to = "/whats-on.html"
+  status = 301
+[[redirects]]
+  from = "/rates.html"
+  to = "/hire.html"
+  status = 301
+[[redirects]]
+  from = "/spaces.html"
+  to = "/the-hub.html"
+  status = 301
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Frame-Options = "SAMEORIGIN"
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"

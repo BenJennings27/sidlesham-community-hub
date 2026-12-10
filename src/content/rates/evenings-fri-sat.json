@@ -1,0 +1,18 @@
+{
+  "heading": "Evenings, Friday and Saturday",
+  "order": 6,
+  "rows": [
+    {
+      "item": "Main Hall, including kitchen",
+      "price": "£100"
+    },
+    {
+      "item": "Downs View Room or Villagers Bar",
+      "price": "£80"
+    },
+    {
+      "item": "Whole building",
+      "price": "£175"
+    }
+  ]
+}

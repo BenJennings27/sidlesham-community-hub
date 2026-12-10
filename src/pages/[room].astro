@@ -1,0 +1,37 @@
+---
+import { getCollection, render } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import Banner from '../components/Banner.astro';
+import site from '../data/site.json';
+
+export async function getStaticPaths() {
+  const rooms = await getCollection('rooms');
+  return rooms.map(r => ({ params: { room: r.id }, props: { room: r } }));
+}
+const { room } = Astro.props;
+const { Content } = await render(room);
+const d = room.data;
+---
+<Base title={d.title} description={d.description} ogImage={d.bannerImage} path={`/${room.id}.html`}>
+  <Banner image={d.bannerImage} heading={d.title} intro={d.description} />
+  <section class="section">
+    <div class="wrap two-col">
+      <div>
+        <p class="lead">{d.intro}</p>
+        <Content />
+        <h2>At a glance</h2>
+        <dl class="facts">
+          {d.facts.map(f => <div><dt>{f.label}</dt><dd>{f.value}</dd></div>)}
+        </dl>
+        {d.footnote && <p class="small">{d.footnote} <a href="/hire.html">Full rate card</a>.</p>}
+      </div>
+      <aside class="aside">
+        <h3>Book this room</h3>
+        <p>Tell us the date, start and finish time and what you have planned. Our bookings trustee will come back to you to confirm.</p>
+        <p><strong><a href={`tel:${site.bookingsPhoneLink}`}>{site.bookingsPhone}</a></strong><br><a href={`mailto:${site.bookingsEmail}`}>{site.bookingsEmail}</a></p>
+        <a class="btn btn-primary" href="/booking.html">Book a room</a>
+        <a class="btn btn-outline" href="/hire.html">Hire rates</a>
+      </aside>
+    </div>
+  </section>
+</Base>

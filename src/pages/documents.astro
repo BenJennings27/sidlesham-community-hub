@@ -1,0 +1,42 @@
+---
+import { getCollection, render } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import Banner from '../components/Banner.astro';
+import site from '../data/site.json';
+
+const all = (await getCollection('documents')).sort((a,b)=>a.data.order-b.data.order);
+const groups = ['Minutes of meetings','Annual General Meeting','Governing documents'];
+---
+<Base title="Documents" description="Minutes, policies and other documents published by Sidlesham Community Association." path="/documents.html">
+  <Banner image="https://www.sidleshammemorialhall.co.uk/optimised/apple-orchard.webp" heading="Documents" intro="Minutes, policies and other papers published by the Association." />
+  <section class="section"><div class="wrap two-col">
+    <div>
+      {groups.map(g => {
+        const items = all.filter(d => d.data.group === g);
+        return (
+          <>
+            <h2 style="margin-top:2.5rem">{g}</h2>
+            {g === 'Minutes of meetings' && (
+              <div class="notice"><p>Minutes are published in draft and remain in draft until they are approved at the following meeting.</p></div>
+            )}
+            {items.length ? (
+              <ul class="mini-list">
+                {items.map(d => (
+                  <li><strong>{d.data.dateLabel}</strong><span><a href={d.data.file}>{d.data.title}</a></span></li>
+                ))}
+              </ul>
+            ) : (
+              <ul class="mini-list"><li><strong>To follow</strong><span>These are being prepared for publication.</span></li></ul>
+            )}
+          </>
+        );
+      })}
+    </div>
+    <aside class="aside">
+      <h3>About the Association</h3>
+      <p>{site.charityLine}</p>
+      <p>The trustees meet regularly and hold an Annual General Meeting each autumn, to which everyone in the parish is welcome.</p>
+      <a class="btn btn-outline" href="/trustees.html">Trustees</a>
+    </aside>
+  </div></section>
+</Base>

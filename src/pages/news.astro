@@ -1,0 +1,31 @@
+---
+import { getCollection, render } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import Banner from '../components/Banner.astro';
+
+const posts = (await getCollection('news', ({data}) => !data.draft))
+  .sort((a,b)=> b.data.date.valueOf() - a.data.date.valueOf());
+const fmt = (d) => d.toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric'});
+---
+<Base title="News" description="News and updates from Sidlesham Community Hub." ogImage="/images/rec-race.webp" path="/news.html">
+  <Banner image="/images/rec-race.webp" heading="News" intro="Updates from the Hub and the Recreation Ground." />
+  <section class="section"><div class="wrap">
+    {posts.length ? (
+      <div class="cards">
+        {posts.map(p => (
+          <article class="card">
+            {p.data.image && <img src={p.data.image} alt="">}
+            <div class="card-body">
+              <h3>{p.data.title}</h3>
+              <p class="small">{fmt(p.data.date)}</p>
+              <p>{p.data.summary}</p>
+              <a href={`/news/${p.id}.html`}>Read more</a>
+            </div>
+          </article>
+        ))}
+      </div>
+    ) : (
+      <p class="lead">There is no news to report just yet. Check back soon.</p>
+    )}
+  </div></section>
+</Base>

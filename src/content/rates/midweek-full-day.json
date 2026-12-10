@@ -1,0 +1,18 @@
+{
+  "heading": "Mid-week, full day",
+  "order": 4,
+  "rows": [
+    {
+      "item": "Main Hall, including kitchen",
+      "price": "£105"
+    },
+    {
+      "item": "Downs View Room or Villagers Bar",
+      "price": "£80"
+    },
+    {
+      "item": "Whole building",
+      "price": "£150"
+    }
+  ]
+}
