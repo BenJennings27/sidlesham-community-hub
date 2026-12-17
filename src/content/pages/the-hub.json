@@ -2,16 +2,16 @@
   "title": "The Hub",
   "description": "The rooms inside Sidlesham Memorial Hall: Main Hall with stage, Villagers Bar, Downs View Room, Conference Room and the commercial kitchen.",
   "banner": {
-    "image": "https://www.sidleshammemorialhall.co.uk/optimised/main-hall-2.webp",
+    "image": "/images/main-hall-circle.webp",
     "heading": "The Hub",
     "intro": "Four rooms, a commercial kitchen, and the whole building when you need it."
   },
   "cards": [
     {
-      "image": "https://www.sidleshammemorialhall.co.uk/optimised/main-hall-2.webp",
+      "image": "/images/main-hall-party.webp",
       "imageAlt": "",
       "title": "Main Hall",
-      "text": "19m × 9.5m with a stage and integral bar. Seats 140 for concerts, 100 for a wedding breakfast.",
+      "text": "19m × 9.5m with a built stage and its own bar. Seats 140 for concerts, 100 for a wedding breakfast.",
       "linkLabel": "Details",
       "linkUrl": "/main-hall.html"
     },
@@ -43,7 +43,7 @@
       "image": "https://www.sidleshammemorialhall.co.uk/optimised/stock-frying-pan.webp",
       "imageAlt": "",
       "title": "Kitchen",
-      "text": "Range cooker, refrigeration, commercial dishwasher, cutlery and crockery. Included with Main Hall hire.",
+      "text": "Range cooker, refrigeration, commercial dishwasher, cutlery and crockery. Included with every room hire.",
       "linkLabel": "Rates",
       "linkUrl": "/hire.html"
     },
@@ -58,8 +58,12 @@
   ],
   "extraSections": [
     {
-      "heading": "Bar and licensing",
-      "body": "For a modest fee the SCA can run a cash bar for your event. Alternatively you can bring your own drink, subject to a corkage charge and compliance with licensing legislation. Ask when you book."
+      "heading": "Two bars",
+      "body": "There are two bars at the Hub: one in the Main Hall and one in the Villagers Bar. Either can be opened for any event.\n\nFor a modest fee the SCA can run a cash bar for you. Alternatively you can bring your own drink, subject to a corkage charge and compliance with licensing legislation. Ask when you book."
+    },
+    {
+      "heading": "The stage",
+      "body": "The Main Hall has a permanent built stage with a full lighting rig. There are access points both front of house and from backstage, and rooms to change in."
     }
   ]
 }

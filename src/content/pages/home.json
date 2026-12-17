@@ -19,10 +19,10 @@
   },
   "cards": [
     {
-      "image": "https://www.sidleshammemorialhall.co.uk/optimised/main-hall-2.webp",
-      "imageAlt": "The Main Hall",
+      "image": "/images/main-hall-party.webp",
+      "imageAlt": "The Main Hall set up for a party",
       "title": "Main Hall",
-      "text": "A 140-seat hall with a proper stage, LED lighting and its own bar. Concerts, drama, weddings, parties, classes.",
+      "text": "A 140-seat hall with a built stage, full lighting rig and its own bar. Concerts, drama, weddings, parties, classes.",
       "linkLabel": "Main Hall",
       "linkUrl": "/main-hall.html"
     },
@@ -114,7 +114,7 @@
   "cta": {
     "eyebrow": "Hire the Hub",
     "heading": "Planning an event or starting a class?",
-    "text": "Rooms from £15 an hour for local groups. The Main Hall includes the commercial kitchen, and the SCA can run a bar. Our bookings trustee will confirm the date and price.",
+    "text": "£20 an hour for the Main Hall and £10 an hour for every other room, with use of the kitchen included either way. Two bars available. Our bookings trustee will confirm the date and price.",
     "buttonOneLabel": "Book a room",
     "buttonOneUrl": "/booking.html",
     "buttonTwoLabel": "See hire rates",

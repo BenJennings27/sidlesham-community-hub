@@ -1,0 +1,14 @@
+{
+  "heading": "Booking fee",
+  "order": 3,
+  "rows": [
+    {
+      "item": "Payable at the time of booking, non-refundable",
+      "price": "£10"
+    },
+    {
+      "item": "Additional hours, or part of an hour",
+      "price": "£10"
+    }
+  ]
+}

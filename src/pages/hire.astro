@@ -12,8 +12,8 @@ const tables = (await getCollection('rates')).sort((a,b)=>a.data.order-b.data.or
   <section class="section">
     <div class="wrap">
       <h2>How to book</h2>
-      <p>Send a <a href="/booking.html">booking enquiry</a> or call <a href={`tel:${site.bookingsPhoneLink}`}>{site.bookingsPhone}</a> with your date, times and what you have planned. We'll check the diary and confirm the price. Payment is taken when the booking is confirmed; a deposit is normally required unless you're known to a trustee, and a refundable damage and heating deposit may be requested for larger parties.</p>
-      <div class="notice" style="margin-top:2rem"><p>Prices are for guidance and don't constitute an offer; terms and conditions apply. Rates below are for local and community use. Commercial and corporate hires carry a 33% surcharge. Special hire deals are often available, so do ask.</p></div>
+      <p>Send a <a href="/booking.html">booking enquiry</a> or call <a href={`tel:${site.bookingsPhoneLink}`}>{site.bookingsPhone}</a> with your date, the times you need including setting up and clearing away, and what you have planned. We'll check the diary and confirm.</p>
+      <div class="notice" style="margin-top:2rem"><p>Simple hourly rates, with use of the kitchen included whichever room you book. A &pound;10 booking fee is payable at the time of booking and is non-refundable. Your booking is not confirmed until the booking form has been received and payment made.</p></div>
       <div class="rates-grid">
         {tables.map(t => (
           <table class="rates">
@@ -25,8 +25,20 @@ const tables = (await getCollection('rates')).sort((a,b)=>a.data.order-b.data.or
         ))}
       </div>
       <p class="small">Refreshments are available for football fixtures and training. See the <a href="/recreation-ground.html">Recreation Ground</a> page for the clubs who play here.</p>
-      <h2 style="margin-top:2rem">Bar</h2>
-      <p>For a modest fee the SCA can provide a cash bar. Alternatively, bring your own drink, subject to a corkage charge and compliance with licensing legislation.</p>
+
+      <h2 style="margin-top:2rem">Bars</h2>
+      <p>There are two bars: one in the Main Hall and one in the Villagers Bar. Either can be opened for any event. For a modest fee the SCA can run a cash bar for you, or you can bring your own drink, subject to a corkage charge and compliance with licensing legislation.</p>
+
+      <h2 style="margin-top:2rem">Terms of hire</h2>
+      <ul class="mini-list">
+        <li><strong>Booking fee</strong><span>&pound;10, payable at the time of booking. Non-refundable.</span></li>
+        <li><strong>Balance</strong><span>Due no less than four weeks before the event.</span></li>
+        <li><strong>Overrunning</strong><span>&pound;10 an hour, or part of an hour, beyond the booked finishing time.</span></li>
+        <li><strong>Cancellation</strong><span>More than four weeks before: full refund less the booking fee. Between four weeks and one week: 50% less the booking fee. Less than one week: no refund.</span></li>
+        <li><strong>Leaving the hall</strong><span>Please leave the premises clean and tidy and take your rubbish with you. Any damage is the hirer's responsibility.</span></li>
+        <li><strong>No smoking</strong><span>The Memorial Hall premises are a non-smoking area.</span></li>
+      </ul>
+      <p class="small">These are a summary. The full booking form and terms and conditions are on the <a href="/documents.html">Documents</a> page, and the form must be completed and returned before a booking is confirmed.</p>
       <p>Questions about pricing: {site.pricingName}, on <a href={`tel:${site.pricingPhoneLink}`}>{site.pricingPhone}</a>.</p>
       <a class="btn btn-primary" href="/booking.html">Book a room</a>
     </div>

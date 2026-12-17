@@ -11,9 +11,11 @@ facts:
     value: "Up to 12"
   - label: "Size"
     value: "3.7m × 3.7m"
+  - label: "Hire"
+    value: "£10 an hour, including the kitchen"
   - label: "Equipment"
     value: "Wifi, AV on request"
-footnote: "Community rates shown; commercial hires carry a 33% surcharge."
+footnote: "A £10 booking fee is payable at the time of booking and is non-refundable."
 ---
 
 Wifi throughout, and AV equipment can be set up on request when you book.

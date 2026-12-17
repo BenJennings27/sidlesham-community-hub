@@ -13,11 +13,11 @@ facts:
     value: "11.4m × 5.7m"
   - label: "Links to"
     value: "Downs View Room, adjacent and interconnected"
-  - label: "Short lets"
-    value: "£15 an hour combined with the Downs View Room"
-  - label: "Evenings"
-    value: "£60 Sunday to Thursday, £80 Friday and Saturday"
-footnote: "Special hire deals are available; ask when you enquire. Community rates shown; commercial hires carry a 33% surcharge."
+  - label: "Bar"
+    value: "Its own bar, which can be opened for any event"
+  - label: "Hire"
+    value: "£10 an hour, including the kitchen"
+footnote: "A £10 booking fee is payable at the time of booking and is non-refundable."
 ---
 
 For private hire it's a welcoming space for smaller parties of 30 to 60, and it links directly to the Downs View Room if you need more space.
