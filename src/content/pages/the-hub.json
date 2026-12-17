@@ -8,50 +8,50 @@
   },
   "cards": [
     {
-      "image": "/images/main-hall-party.webp",
-      "imageAlt": "",
       "title": "Main Hall",
       "text": "19m × 9.5m with a built stage and its own bar. Seats 140 for concerts, 100 for a wedding breakfast.",
+      "image": "/images/main-hall-party.webp",
+      "imageAlt": "",
       "linkLabel": "Details",
       "linkUrl": "/main-hall.html"
     },
     {
-      "image": "https://www.sidleshammemorialhall.co.uk/optimised/villagers-bar.webp",
-      "imageAlt": "",
       "title": "Villagers Bar",
       "text": "Our village pub, 11.4m × 5.7m. Parties of 30 to 60, linked to the Downs View Room.",
+      "image": "https://www.sidleshammemorialhall.co.uk/optimised/villagers-bar.webp",
+      "imageAlt": "",
       "linkLabel": "Details",
       "linkUrl": "/villagers-bar.html"
     },
     {
-      "image": "https://www.sidleshammemorialhall.co.uk/optimised/downsview-room.webp",
-      "imageAlt": "",
       "title": "Downs View Room",
       "text": "13.4m × 5.7m with views over the pitches. Talks, socials, 30 to 60 guests.",
+      "image": "https://www.sidleshammemorialhall.co.uk/optimised/downsview-room.webp",
+      "imageAlt": "",
       "linkLabel": "Details",
       "linkUrl": "/downs-view-room.html"
     },
     {
-      "image": "https://www.sidleshammemorialhall.co.uk/optimised/img_1356.webp",
-      "imageAlt": "",
       "title": "Conference Room",
       "text": "3.7m × 3.7m for up to twelve. Wifi, AV equipment on request.",
+      "image": "https://www.sidleshammemorialhall.co.uk/optimised/img_1356.webp",
+      "imageAlt": "",
       "linkLabel": "Details",
       "linkUrl": "/conference-room.html"
     },
     {
-      "image": "https://www.sidleshammemorialhall.co.uk/optimised/stock-frying-pan.webp",
-      "imageAlt": "",
       "title": "Kitchen",
       "text": "Range cooker, refrigeration, commercial dishwasher, cutlery and crockery. Included with every room hire.",
+      "image": "https://www.sidleshammemorialhall.co.uk/optimised/stock-frying-pan.webp",
+      "imageAlt": "",
       "linkLabel": "Rates",
       "linkUrl": "/hire.html"
     },
     {
-      "image": "",
-      "imageAlt": "",
       "title": "Whole building",
       "text": "Main Hall, both bar rooms, conference room and kitchen together. The simplest option for weddings and large events.",
+      "image": "/images/hero.jpg",
+      "imageAlt": "",
       "linkLabel": "Rates",
       "linkUrl": "/hire.html"
     }
@@ -59,11 +59,15 @@
   "extraSections": [
     {
       "heading": "Two bars",
-      "body": "There are two bars at the Hub: one in the Main Hall and one in the Villagers Bar. Either can be opened for any event.\n\nFor a modest fee the SCA can run a cash bar for you. Alternatively you can bring your own drink, subject to a corkage charge and compliance with licensing legislation. Ask when you book."
+      "body": "There are two bars at the Hub: one in the Main Hall and one in the Villagers Bar. Either can be opened for any event.\n\nFor a modest fee the SCA can run a cash bar for you. Alternatively you can bring your own drink, subject to a corkage charge and compliance with licensing legislation. Ask when you book.",
+      "buttonLabel": "",
+      "buttonUrl": ""
     },
     {
       "heading": "The stage",
-      "body": "The Main Hall has a permanent built stage with a full lighting rig. There are access points both front of house and from backstage, and rooms to change in."
+      "body": "The Main Hall has a permanent built stage with a full lighting rig. There are access points both front of house and from backstage, and rooms to change in.",
+      "buttonLabel": "",
+      "buttonUrl": ""
     }
   ]
 }
