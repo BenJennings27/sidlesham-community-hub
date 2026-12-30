@@ -8,42 +8,42 @@
   },
   "cards": [
     {
-      "image": "https://www.sidleshammemorialhall.co.uk/optimised/home-game.webp",
-      "imageAlt": "",
       "title": "Football pitches and changing rooms",
       "text": "A fenced, full-size pitch with goals and a junior pitch with removable posts, with modern changing rooms in the hall. Home to Infinity FC on Saturday afternoons and popular with local junior clubs.",
+      "image": "https://www.sidleshammemorialhall.co.uk/optimised/home-game.webp",
+      "imageAlt": "",
       "linkLabel": "Ask about pitch hire",
       "linkUrl": "/contact.html"
     },
     {
-      "image": "https://www.sidleshammemorialhall.co.uk/optimised/panoramic-playground.webp",
-      "imageAlt": "",
       "title": "Children's playground",
       "text": "Fenced and maintained by our volunteers, with climbing frames, swings, slides and a zip wire that's always popular with children and teens.",
+      "image": "/images/image004.jpg",
+      "imageAlt": "",
       "linkLabel": "",
       "linkUrl": ""
     },
     {
-      "image": "",
-      "imageAlt": "",
       "title": "Outdoor gym",
       "text": "Machines covering all the main muscle groups, laid out for a balanced whole-body workout. Free to use, any time.",
+      "image": "",
+      "imageAlt": "",
       "linkLabel": "",
       "linkUrl": ""
     },
     {
-      "image": "https://www.sidleshammemorialhall.co.uk/optimised/apple-orchard.webp",
-      "imageAlt": "",
       "title": "Community orchard and gardens",
       "text": "Lovingly tended by one of our volunteers. A quiet spot for a walk, and a lovely backdrop for photos at an event.",
+      "image": "https://www.sidleshammemorialhall.co.uk/optimised/apple-orchard.webp",
+      "imageAlt": "",
       "linkLabel": "",
       "linkUrl": ""
     },
     {
-      "image": "https://www.sidleshammemorialhall.co.uk/optimised/hot-dog-stock.webp",
-      "imageAlt": "",
       "title": "Snack bar",
       "text": "Opens according to demand: during football matches, and after school and at weekends when the playground is busy. Teas, coffees, soft drinks, snacks, ices and hot food.",
+      "image": "https://www.sidleshammemorialhall.co.uk/optimised/hot-dog-stock.webp",
+      "imageAlt": "",
       "linkLabel": "",
       "linkUrl": ""
     }
@@ -51,7 +51,11 @@
   "extraSections": [
     {
       "heading": "Clubs who play here",
-      "body": "The pitches are home to Infinity FC, Emsworth Town, Chichester City Girls U14 to U16, and Paulsgrove Athletic U13. Infinity FC also run Inclusive Football for All sessions through the season.\n\n**Football bookings** are looked after by Mike, one of our volunteers. Email [footballsmrg@gmail.com](mailto:footballsmrg@gmail.com), or call [07963 570792](tel:07963570792) or [07380 995727](tel:07380995727).\n\nPitch hire, training and floodlight charges are on the [Hire & Rates](/hire.html) page. Refreshments are available from the snack bar for fixtures and training."
+      "body": "The pitches are home to Infinity FC, Emsworth Town, Chichester City Girls U14 to U16, and Paulsgrove Athletic U13. Infinity FC also run Inclusive Football for All sessions through the season.\n\n**Football bookings** are looked after by Mike, one of our volunteers. Email [footballsmrg@gmail.com](mailto:footballsmrg@gmail.com), or call [07963 570792](tel:07963570792) or [07380 995727](tel:07380995727).\n\nPitch hire, training and floodlight charges are on the [Hire & Rates](/hire.html) page. Refreshments are available from the snack bar for fixtures and training.",
+      "buttonLabel": "",
+      "buttonUrl": "",
+      "buttonTwoLabel": "",
+      "buttonTwoUrl": ""
     },
     {
       "heading": "Fixtures",
@@ -63,11 +67,19 @@
     },
     {
       "heading": "Inclusive football for all",
-      "body": "Infinity FC run inclusive football on the recreation ground every **Thursday from 5pm to 6pm**.\n\nIt is fun and supportive, open to all abilities and ages, and builds skills and confidence with qualified and caring coaches.\n\nTo join, please register, or email [infinityfcevents@gmail.com](mailto:infinityfcevents@gmail.com) for information."
+      "body": "Infinity FC run inclusive football on the recreation ground every **Thursday from 5pm to 6pm**.\n\nIt is fun and supportive, open to all abilities and ages, and builds skills and confidence with qualified and caring coaches.\n\nTo join, please register, or email [infinityfcevents@gmail.com](mailto:infinityfcevents@gmail.com) for information.",
+      "buttonLabel": "",
+      "buttonUrl": "",
+      "buttonTwoLabel": "",
+      "buttonTwoUrl": ""
     },
     {
       "heading": "About the ground",
-      "body": "The Recreation Ground was bought by Sidlesham Parish Council from the Ministry of Agriculture and Fisheries in 1956, with a covenant that it's used only as a sports field or recreation ground. The Parish Council owns the whole 8.61-acre site and the Memorial Hall; the SCA runs them under a rolling agreement."
+      "body": "The Recreation Ground was bought by Sidlesham Parish Council from the Ministry of Agriculture and Fisheries in 1956, with a covenant that it's used only as a sports field or recreation ground. The Parish Council owns the whole 8.61-acre site and the Memorial Hall; the SCA runs them under a rolling agreement.",
+      "buttonLabel": "",
+      "buttonUrl": "",
+      "buttonTwoLabel": "",
+      "buttonTwoUrl": ""
     }
   ]
 }
