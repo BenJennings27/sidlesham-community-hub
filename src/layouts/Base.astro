@@ -53,13 +53,13 @@ const f = site.footer;
       <ul>
         {nav.map(item => (item.sub && item.sub.length) ? (
           <li class="has-sub">
-            <a href={item.href}>{item.label}</a>
+            <a href={item.url}>{item.label}</a>
             <ul class="sub">
-              {item.sub.map(s => <li><a href={s.href}>{s.label}</a></li>)}
+              {item.sub.map(s => <li><a href={s.url}>{s.label}</a></li>)}
             </ul>
           </li>
         ) : (
-          <li><a href={item.href}>{item.label}</a></li>
+          <li><a href={item.url}>{item.label}</a></li>
         ))}
       </ul>
     </nav>
