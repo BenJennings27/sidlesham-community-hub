@@ -15,7 +15,7 @@ collections:
   label: Hall details
   files:
   - name: site
-    label: Contact details and the banner at the top of every page
+    label: Contact details, menu, footer and the banner at the top
     file: src/data/site.json
     description: Changing a phone number or email here updates it everywhere on the site.
     fields:
@@ -78,6 +78,86 @@ collections:
         widget: string
       - name: linkUrl
         label: Link goes to
+        widget: string
+    - name: nav
+      label: Navigation menu
+      widget: list
+      label_singular: Menu item
+      summary: '{{fields.label}}'
+      fields:
+      - name: label
+        label: Wording
+        widget: string
+      - name: url
+        label: Goes to
+        widget: string
+      - name: sub
+        label: Drop-down items (leave empty for none)
+        widget: list
+        summary: '{{fields.label}}'
+        required: false
+        fields:
+        - name: label
+          label: Wording
+          widget: string
+        - name: url
+          label: Goes to
+          widget: string
+    - name: footer
+      label: Footer
+      widget: object
+      fields:
+      - name: signImage
+        label: Village sign picture
+        widget: image
+        required: false
+      - name: signAlt
+        label: Picture description (for screen readers)
+        widget: string
+        required: false
+      - name: contactHeading
+        label: Middle column heading
+        widget: string
+      - name: contactExtraLinks
+        label: Extra links in the middle column
+        widget: list
+        summary: '{{fields.label}}'
+        required: false
+        fields:
+        - name: label
+          label: Wording
+          widget: string
+        - name: url
+          label: Goes to
+          widget: string
+      - name: linksHeading
+        label: Right column heading
+        widget: string
+      - name: links
+        label: Right column links
+        widget: list
+        summary: '{{fields.label}}'
+        fields:
+        - name: label
+          label: Wording
+          widget: string
+        - name: url
+          label: Goes to
+          widget: string
+      - name: privacyLabel
+        label: Privacy link wording
+        widget: string
+      - name: privacyUrl
+        label: Privacy link goes to
+        widget: string
+      - name: creditText
+        label: Credit wording
+        widget: string
+      - name: creditName
+        label: Credit name
+        widget: string
+      - name: creditUrl
+        label: Credit link
         widget: string
 - name: pages
   label: Pages
@@ -463,6 +543,200 @@ collections:
     - name: buttonUrl
       label: Button goes to
       widget: string
+  - name: whats_on
+    label: What's On page
+    file: src/content/pages/whats-on.json
+    fields:
+    - &id006
+      name: title
+      label: Page title (browser tab and search results)
+      widget: string
+    - &id007
+      name: description
+      label: Search engine description
+      widget: text
+    - &id008
+      name: banner
+      label: Picture strip at the top
+      widget: object
+      fields:
+      - name: image
+        label: Picture
+        widget: image
+        required: false
+      - name: heading
+        label: Heading
+        widget: string
+      - name: intro
+        label: Line underneath
+        widget: text
+    - name: timetableHeading
+      label: Heading above the weekly timetable
+      widget: string
+    - name: timetableNote
+      label: Note under the timetable
+      widget: markdown
+    - name: sideSections
+      label: Right-hand column
+      widget: list
+      label_singular: Section
+      summary: '{{fields.heading}}'
+      fields:
+      - name: heading
+        label: Heading
+        widget: string
+      - name: body
+        label: Wording
+        widget: markdown
+      - name: buttonLabel
+        label: Button wording
+        widget: string
+        required: false
+      - name: buttonUrl
+        label: Button goes to
+        widget: string
+        required: false
+      - name: buttonTwoLabel
+        label: Second button wording
+        widget: string
+        required: false
+      - name: buttonTwoUrl
+        label: Second button goes to
+        widget: string
+        required: false
+    - name: sideNote
+      label: Note at the bottom of the right-hand column
+      widget: markdown
+      required: false
+  - name: hire
+    label: Hire & Rates page
+    file: src/content/pages/hire.json
+    fields:
+    - *id006
+    - *id007
+    - *id008
+    - name: howToBookHeading
+      label: '''How to book'' heading'
+      widget: string
+    - name: howToBookBody
+      label: '''How to book'' wording'
+      widget: markdown
+    - name: notice
+      label: Green box under 'How to book'
+      widget: text
+    - name: ratesNote
+      label: Note under the rate tables
+      widget: markdown
+    - name: extraSections
+      label: Sections between the rates and the terms
+      widget: list
+      label_singular: Section
+      summary: '{{fields.heading}}'
+      fields:
+      - name: heading
+        label: Heading
+        widget: string
+      - name: body
+        label: Wording
+        widget: markdown
+    - name: termsHeading
+      label: '''Terms of hire'' heading'
+      widget: string
+    - name: terms
+      label: Terms of hire
+      widget: list
+      summary: '{{fields.label}}'
+      fields:
+      - name: label
+        label: Label
+        widget: string
+      - name: detail
+        label: Detail
+        widget: text
+    - name: termsNote
+      label: Note under the terms
+      widget: markdown
+    - name: closingHeading
+      label: Heading above the pricing contact
+      widget: string
+    - name: buttonLabel
+      label: Button wording
+      widget: string
+    - name: buttonUrl
+      label: Button goes to
+      widget: string
+  - name: trustees_page
+    label: Trustees page
+    file: src/content/pages/trustees-page.json
+    fields:
+    - *id006
+    - *id007
+    - *id008
+    - name: volunteersHeading
+      label: Heading above the volunteers
+      widget: string
+    - name: aboutHeading
+      label: '''How the SCA is run'' heading'
+      widget: string
+    - name: aboutBody
+      label: '''How the SCA is run'' wording'
+      widget: markdown
+    - name: buttonLabel
+      label: Button wording
+      widget: string
+    - name: buttonUrl
+      label: Button goes to
+      widget: string
+    - name: asideHeading
+      label: Right-hand box heading
+      widget: string
+    - name: asideLinkLabel
+      label: Right-hand box link wording
+      widget: string
+    - name: asideLinkUrl
+      label: Right-hand box link goes to
+      widget: string
+    - name: asideButtonLabel
+      label: Right-hand box button wording
+      widget: string
+    - name: asideButtonUrl
+      label: Right-hand box button goes to
+      widget: string
+  - name: documents_page
+    label: Documents page
+    file: src/content/pages/documents-page.json
+    fields:
+    - *id006
+    - *id007
+    - *id008
+    - name: draftNote
+      label: Note about minutes being in draft
+      widget: text
+    - name: emptyText
+      label: Shown when a section has no documents yet
+      widget: text
+    - name: asideHeading
+      label: Right-hand box heading
+      widget: string
+    - name: asideBody
+      label: Right-hand box wording
+      widget: markdown
+    - name: asideButtonLabel
+      label: Right-hand box button wording
+      widget: string
+    - name: asideButtonUrl
+      label: Right-hand box button goes to
+      widget: string
+  - name: news_page
+    label: News page
+    file: src/content/pages/news-page.json
+    fields:
+    - *id006
+    - *id007
+    - *id008
+    - name: emptyText
+      label: Shown when there are no news posts
+      widget: text
 - name: news
   label: News
   label_singular: News post

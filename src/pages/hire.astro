@@ -1,46 +1,47 @@
 ---
-import { getCollection, render } from 'astro:content';
+import { getCollection } from 'astro:content';
 import Base from '../layouts/Base.astro';
 import Banner from '../components/Banner.astro';
+import Prose from '../components/Prose.astro';
+import p from '../content/pages/hire.json';
 import site from '../data/site.json';
 
 const tables = (await getCollection('rates')).sort((a,b)=>a.data.order-b.data.order);
 ---
-<Base title="Hire & Rates" description="How to hire Sidlesham Memorial Hall and the full rate card: Main Hall, Villagers Bar, Downs View Room, whole building, football pitches, short lets and weekend hire." ogImage="https://www.sidleshammemorialhall.co.uk/optimised/main-hall-2.webp" path="/hire.html">
-  <Banner image="https://www.sidleshammemorialhall.co.uk/optimised/main-hall-2.webp" heading="Hire &amp; Rates"
-          intro="Community rates for local groups, with the whole building available for larger events." />
+<Base title={p.title} description={p.description} ogImage={p.banner.image} path="/hire.html">
+  <Banner image={p.banner.image} heading={p.banner.heading} intro={p.banner.intro} />
   <section class="section">
     <div class="wrap">
-      <h2>How to book</h2>
-      <p>Send a <a href="/booking.html">booking enquiry</a> or call <a href={`tel:${site.bookingsPhoneLink}`}>{site.bookingsPhone}</a> with your date, the times you need including setting up and clearing away, and what you have planned. We'll check the diary and confirm.</p>
-      <div class="notice" style="margin-top:2rem"><p>Simple hourly rates, with use of the kitchen included whichever room you book. A &pound;10 booking fee is payable at the time of booking and is non-refundable. Your booking is not confirmed until the booking form has been received and payment made.</p></div>
+      <h2>{p.howToBookHeading}</h2>
+      <Prose text={p.howToBookBody} />
+      <p>Call <a href={`tel:${site.bookingsPhoneLink}`}>{site.bookingsPhone}</a> or email <a href={`mailto:${site.bookingsEmail}`}>{site.bookingsEmail}</a>.</p>
+      <div class="notice" style="margin-top:2rem"><p>{p.notice}</p></div>
       <div class="rates-grid">
         {tables.map(t => (
           <table class="rates">
             <thead><tr><th colspan="2">{t.data.heading}</th></tr></thead>
-            <tbody>
-              {t.data.rows.map(r => <tr><td>{r.item}</td><td>{r.price}</td></tr>)}
-            </tbody>
+            <tbody>{t.data.rows.map(r => <tr><td>{r.item}</td><td>{r.price}</td></tr>)}</tbody>
           </table>
         ))}
       </div>
-      <p class="small">Refreshments are available for football fixtures and training. See the <a href="/recreation-ground.html">Recreation Ground</a> page for the clubs who play here.</p>
+      <div class="small"><Prose text={p.ratesNote} /></div>
 
-      <h2 style="margin-top:2rem">Bars</h2>
-      <p>There are two bars: one in the Main Hall and one in the Villagers Bar. Either can be opened for any event. For a modest fee the SCA can run a cash bar for you, or you can bring your own drink, subject to a corkage charge and compliance with licensing legislation.</p>
+      {p.extraSections.map(s => (
+        <>
+          <h2 style="margin-top:2rem">{s.heading}</h2>
+          <Prose text={s.body} />
+        </>
+      ))}
 
-      <h2 style="margin-top:2rem">Terms of hire</h2>
+      <h2 style="margin-top:2rem">{p.termsHeading}</h2>
       <ul class="mini-list">
-        <li><strong>Booking fee</strong><span>&pound;10, payable at the time of booking. Non-refundable.</span></li>
-        <li><strong>Balance</strong><span>Due no less than four weeks before the event.</span></li>
-        <li><strong>Overrunning</strong><span>&pound;10 an hour, or part of an hour, beyond the booked finishing time.</span></li>
-        <li><strong>Cancellation</strong><span>More than four weeks before: full refund less the booking fee. Between four weeks and one week: 50% less the booking fee. Less than one week: no refund.</span></li>
-        <li><strong>Leaving the hall</strong><span>Please leave the premises clean and tidy and take your rubbish with you. Any damage is the hirer's responsibility.</span></li>
-        <li><strong>No smoking</strong><span>The Memorial Hall premises are a non-smoking area.</span></li>
+        {p.terms.map(t => <li><strong>{t.label}</strong><span>{t.detail}</span></li>)}
       </ul>
-      <p class="small">These are a summary. The full booking form and terms and conditions are on the <a href="/documents.html">Documents</a> page, and the form must be completed and returned before a booking is confirmed.</p>
-      <p>Questions about pricing: {site.pricingName}, on <a href={`tel:${site.pricingPhoneLink}`}>{site.pricingPhone}</a>.</p>
-      <a class="btn btn-primary" href="/booking.html">Book a room</a>
+      <div class="small"><Prose text={p.termsNote} /></div>
+
+      <h2 style="margin-top:2rem">{p.closingHeading}</h2>
+      <p>{site.pricingName}, on <a href={`tel:${site.pricingPhoneLink}`}>{site.pricingPhone}</a>.</p>
+      <a class="btn btn-primary" href={p.buttonUrl}>{p.buttonLabel}</a>
     </div>
   </section>
 </Base>

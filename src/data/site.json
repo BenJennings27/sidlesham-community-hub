@@ -1,7 +1,11 @@
 {
   "name": "Sidlesham Community Hub",
   "strapline": "Memorial Hall & Recreation Ground",
-  "addressLines": ["Sidlesham Memorial Hall", "Selsey Road, Sidlesham", "Chichester PO20 7RD"],
+  "addressLines": [
+    "Sidlesham Memorial Hall",
+    "Selsey Road, Sidlesham",
+    "Chichester PO20 7RD"
+  ],
   "ownership": "Owned by Sidlesham Parish Council and run by the volunteers of the Sidlesham Community Association.",
   "bookingsPhone": "07337 435146",
   "bookingsPhoneLink": "07337435146",
@@ -17,5 +21,137 @@
     "text": "Inclusive football every Thursday from 5pm, and football most weekends.",
     "linkText": "See what's on",
     "linkUrl": "/whats-on.html"
+  },
+  "nav": [
+    {
+      "label": "Home",
+      "url": "/index.html",
+      "sub": []
+    },
+    {
+      "label": "The Hub",
+      "url": "/the-hub.html",
+      "sub": [
+        {
+          "label": "Overview",
+          "url": "/the-hub.html"
+        },
+        {
+          "label": "Main Hall",
+          "url": "/main-hall.html"
+        },
+        {
+          "label": "Villagers Bar",
+          "url": "/villagers-bar.html"
+        },
+        {
+          "label": "Downs View Room",
+          "url": "/downs-view-room.html"
+        },
+        {
+          "label": "Conference Room",
+          "url": "/conference-room.html"
+        }
+      ]
+    },
+    {
+      "label": "Recreation Ground",
+      "url": "/recreation-ground.html",
+      "sub": []
+    },
+    {
+      "label": "What's On",
+      "url": "/whats-on.html",
+      "sub": []
+    },
+    {
+      "label": "News",
+      "url": "/news.html",
+      "sub": []
+    },
+    {
+      "label": "Hire & Rates",
+      "url": "/hire.html",
+      "sub": []
+    },
+    {
+      "label": "Book a Room",
+      "url": "/booking.html",
+      "sub": []
+    },
+    {
+      "label": "About",
+      "url": "/about.html",
+      "sub": [
+        {
+          "label": "Our story",
+          "url": "/about.html"
+        },
+        {
+          "label": "Trustees",
+          "url": "/trustees.html"
+        },
+        {
+          "label": "Documents",
+          "url": "/documents.html"
+        },
+        {
+          "label": "Privacy",
+          "url": "/privacy.html"
+        }
+      ]
+    },
+    {
+      "label": "Contact",
+      "url": "/contact.html",
+      "sub": []
+    }
+  ],
+  "footer": {
+    "signImage": "/images/sidlesham-sign.webp",
+    "signAlt": "The Sidlesham village sign, painted with the parish church, farmland, local produce and a village cottage",
+    "contactHeading": "Get in touch",
+    "contactExtraLinks": [
+      {
+        "label": "Trustees",
+        "url": "/trustees.html"
+      },
+      {
+        "label": "Documents",
+        "url": "/documents.html"
+      }
+    ],
+    "linksHeading": "The Hub",
+    "links": [
+      {
+        "label": "Main Hall",
+        "url": "/main-hall.html"
+      },
+      {
+        "label": "Villagers Bar",
+        "url": "/villagers-bar.html"
+      },
+      {
+        "label": "Downs View Room",
+        "url": "/downs-view-room.html"
+      },
+      {
+        "label": "Conference Room",
+        "url": "/conference-room.html"
+      },
+      {
+        "label": "Recreation Ground",
+        "url": "/recreation-ground.html"
+      },
+      {
+        "label": "Hire & rates",
+        "url": "/hire.html"
+      }
+    ],
+    "privacyLabel": "Privacy",
+    "privacyUrl": "/privacy.html",
+    "creditText": "Site by",
+    "creditName": "AIWorkMatch",
+    "creditUrl": "https://aiworkmatch.com"
   }
 }

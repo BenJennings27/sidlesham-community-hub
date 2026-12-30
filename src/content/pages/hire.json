@@ -1,0 +1,50 @@
+{
+  "title": "Hire & Rates",
+  "description": "How to hire Sidlesham Memorial Hall and the full rate card: Main Hall, Villagers Bar, Downs View Room, whole building, football pitches, short lets and weekend hire.",
+  "banner": {
+    "image": "https://www.sidleshammemorialhall.co.uk/optimised/main-hall-2.webp",
+    "heading": "Hire & Rates",
+    "intro": "Community rates for local groups, with the whole building available for larger events."
+  },
+  "howToBookHeading": "How to book",
+  "howToBookBody": "Send a [booking enquiry](/booking.html) or call us with your date, the times you need including setting up and clearing away, and what you have planned. We'll check the diary and confirm.",
+  "notice": "Simple hourly rates, with use of the kitchen included whichever room you book. A £10 booking fee is payable at the time of booking and is non-refundable. Your booking is not confirmed until the booking form has been received and payment made.",
+  "ratesNote": "Refreshments are available for football fixtures and training. See the [Recreation Ground](/recreation-ground.html) page for the clubs who play here.",
+  "extraSections": [
+    {
+      "heading": "Bars",
+      "body": "There are two bars: one in the Main Hall and one in the Villagers Bar. Either can be opened for any event. For a modest fee the SCA can run a cash bar for you, or you can bring your own drink, subject to a corkage charge and compliance with licensing legislation."
+    }
+  ],
+  "termsHeading": "Terms of hire",
+  "terms": [
+    {
+      "label": "Booking fee",
+      "detail": "£10, payable at the time of booking. Non-refundable."
+    },
+    {
+      "label": "Balance",
+      "detail": "Due no less than four weeks before the event."
+    },
+    {
+      "label": "Overrunning",
+      "detail": "£10 an hour, or part of an hour, beyond the booked finishing time."
+    },
+    {
+      "label": "Cancellation",
+      "detail": "More than four weeks before: full refund less the booking fee. Between four weeks and one week: 50% less the booking fee. Less than one week: no refund."
+    },
+    {
+      "label": "Leaving the hall",
+      "detail": "Please leave the premises clean and tidy and take your rubbish with you. Any damage is the hirer's responsibility."
+    },
+    {
+      "label": "No smoking",
+      "detail": "The Memorial Hall premises are a non-smoking area."
+    }
+  ],
+  "termsNote": "These are a summary. The full booking form and terms and conditions are on the [Documents](/documents.html) page, and the form must be completed and returned before a booking is confirmed.",
+  "closingHeading": "Questions about pricing",
+  "buttonLabel": "Book a room",
+  "buttonUrl": "/booking.html"
+}

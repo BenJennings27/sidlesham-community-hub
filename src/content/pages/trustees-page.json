@@ -1,0 +1,19 @@
+{
+  "title": "Trustees",
+  "description": "The trustees of Sidlesham Community Association, the charity that runs Sidlesham Memorial Hall and Recreation Ground.",
+  "banner": {
+    "image": "/images/rec-group.webp",
+    "heading": "Trustees",
+    "intro": "The volunteers who run the Sidlesham Community Association and look after the Hub."
+  },
+  "volunteersHeading": "Volunteers",
+  "aboutHeading": "How the SCA is run",
+  "aboutBody": "The trustees meet regularly and hold an Annual General Meeting each autumn, to which everyone in the parish is welcome.\n\nAdditional trustees can be co-opted at any time. If you have skills, interests or simply a wish to help the community, please contact the Chair or any trustee.",
+  "buttonLabel": "Get in touch",
+  "buttonUrl": "/contact.html",
+  "asideHeading": "Documents",
+  "asideLinkLabel": "Minutes, policies and governing documents",
+  "asideLinkUrl": "/documents.html",
+  "asideButtonLabel": "About the SCA",
+  "asideButtonUrl": "/about.html"
+}

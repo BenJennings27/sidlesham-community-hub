@@ -1,0 +1,15 @@
+{
+  "title": "Documents",
+  "description": "Minutes, policies and other documents published by Sidlesham Community Association.",
+  "banner": {
+    "image": "https://www.sidleshammemorialhall.co.uk/optimised/apple-orchard.webp",
+    "heading": "Documents",
+    "intro": "Minutes, policies and other papers published by the Association."
+  },
+  "draftNote": "Minutes are published in draft and remain in draft until they are approved at the following meeting.",
+  "emptyText": "These are being prepared for publication.",
+  "asideHeading": "About the Association",
+  "asideBody": "The trustees meet regularly and hold an Annual General Meeting each autumn, to which everyone in the parish is welcome.",
+  "asideButtonLabel": "Trustees",
+  "asideButtonUrl": "/trustees.html"
+}

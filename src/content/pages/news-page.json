@@ -1,0 +1,10 @@
+{
+  "title": "News",
+  "description": "News and updates from Sidlesham Community Hub.",
+  "banner": {
+    "image": "/images/rec-race.webp",
+    "heading": "News",
+    "intro": "Updates from the Hub and the Recreation Ground."
+  },
+  "emptyText": "There is no news to report just yet. Check back soon."
+}

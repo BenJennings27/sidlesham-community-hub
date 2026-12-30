@@ -1,57 +1,61 @@
 ---
-import { getCollection, render } from 'astro:content';
+import { getCollection } from 'astro:content';
 import Base from '../layouts/Base.astro';
 import Banner from '../components/Banner.astro';
+import Prose from '../components/Prose.astro';
+import p from '../content/pages/trustees-page.json';
 import site from '../data/site.json';
+
 const all = (await getCollection('trustees')).sort((a,b)=>a.data.order-b.data.order);
-const people = all.filter(p => !p.data.isVolunteer);
-const volunteers = all.filter(p => p.data.isVolunteer);
+const people = all.filter(x => !x.data.isVolunteer);
+const volunteers = all.filter(x => x.data.isVolunteer);
+const tel = (n) => `tel:${n.replace(/\s/g,'')}`;
 ---
-<Base title="Trustees" description="The trustees of Sidlesham Community Association, the charity that runs Sidlesham Memorial Hall and Recreation Ground." ogImage="/images/rec-group.webp" path="/trustees.html">
-  <Banner image="/images/rec-group.webp" heading="Trustees" intro="The volunteers who run the Sidlesham Community Association and look after the Hub." />
+<Base title={p.title} description={p.description} ogImage={p.banner.image} path="/trustees.html">
+  <Banner image={p.banner.image} heading={p.banner.heading} intro={p.banner.intro} />
   <section class="section">
     <div class="wrap two-col">
       <div>
         <ul class="people">
-          {people.map(p => (
+          {people.map(x => (
             <li>
-              <strong>{p.data.name}</strong>
+              <strong>{x.data.name}</strong>
               <span>
-                {p.data.role}
-                {p.data.phone && <><br><a href={`tel:${p.data.phone.replace(/\s/g,'')}`}>{p.data.phone}</a></>}
-                {p.data.phoneTwo && <><br><a href={`tel:${p.data.phoneTwo.replace(/\s/g,'')}`}>{p.data.phoneTwo}</a></>}
-                {p.data.email && <><br><a href={`mailto:${p.data.email}`}>{p.data.email}</a></>}
+                {x.data.role}
+                {x.data.phone && <><br><a href={tel(x.data.phone)}>{x.data.phone}</a></>}
+                {x.data.phoneTwo && <><br><a href={tel(x.data.phoneTwo)}>{x.data.phoneTwo}</a></>}
+                {x.data.email && <><br><a href={`mailto:${x.data.email}`}>{x.data.email}</a></>}
               </span>
             </li>
           ))}
         </ul>
         {volunteers.length > 0 && (
           <>
-            <h2 style="margin-top:2.5rem">Volunteers</h2>
+            <h2 style="margin-top:2.5rem">{p.volunteersHeading}</h2>
             <ul class="people">
-              {volunteers.map(p => (
+              {volunteers.map(x => (
                 <li>
-                  <strong>{p.data.name}</strong>
+                  <strong>{x.data.name}</strong>
                   <span>
-                    {p.data.role}
-                    {p.data.phone && <><br><a href={`tel:${p.data.phone.replace(/\s/g,'')}`}>{p.data.phone}</a></>}
-                    {p.data.phoneTwo && <><br><a href={`tel:${p.data.phoneTwo.replace(/\s/g,'')}`}>{p.data.phoneTwo}</a></>}
-                    {p.data.email && <><br><a href={`mailto:${p.data.email}`}>{p.data.email}</a></>}
+                    {x.data.role}
+                    {x.data.phone && <><br><a href={tel(x.data.phone)}>{x.data.phone}</a></>}
+                    {x.data.phoneTwo && <><br><a href={tel(x.data.phoneTwo)}>{x.data.phoneTwo}</a></>}
+                    {x.data.email && <><br><a href={`mailto:${x.data.email}`}>{x.data.email}</a></>}
                   </span>
                 </li>
               ))}
             </ul>
           </>
         )}
-        <h2 style="margin-top:2.5rem">How the SCA is run</h2>
-        <p>{site.charityLine} The trustees meet regularly and hold an Annual General Meeting each autumn, to which everyone in the parish is welcome.</p>
-        <p>Additional trustees can be co-opted at any time. If you have skills, interests or simply a wish to help the community, please contact the Chair or any trustee.</p>
-        <a class="btn btn-primary" href="/contact.html">Get in touch</a>
+        <h2 style="margin-top:2.5rem">{p.aboutHeading}</h2>
+        <p>{site.charityLine}</p>
+        <Prose text={p.aboutBody} />
+        <a class="btn btn-primary" href={p.buttonUrl}>{p.buttonLabel}</a>
       </div>
       <aside class="aside">
-        <h3>Documents</h3>
-        <ul><li><a href="/documents.html">Minutes, policies and governing documents</a></li></ul>
-        <a class="btn btn-outline" href="/about.html">About the SCA</a>
+        <h3>{p.asideHeading}</h3>
+        <ul><li><a href={p.asideLinkUrl}>{p.asideLinkLabel}</a></li></ul>
+        <a class="btn btn-outline" href={p.asideButtonUrl}>{p.asideButtonLabel}</a>
       </aside>
     </div>
   </section>
