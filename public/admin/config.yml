@@ -307,6 +307,14 @@ collections:
         label: Button goes to
         widget: string
         required: false
+      - name: buttonTwoLabel
+        label: Second button wording
+        widget: string
+        required: false
+      - name: buttonTwoUrl
+        label: Second button goes to
+        widget: string
+        required: false
   - name: recreation_ground
     label: Recreation Ground page
     file: src/content/pages/recreation-ground.json
@@ -597,7 +605,7 @@ collections:
     label: Further description
     widget: markdown
 - name: trustees
-  label: Trustees
+  label: Trustees and volunteers
   label_singular: Trustee
   folder: src/content/trustees
   create: true
@@ -618,6 +626,10 @@ collections:
     label: Phone
     widget: string
     required: false
+  - name: phoneTwo
+    label: Second phone (optional)
+    widget: string
+    required: false
   - name: email
     label: Email
     widget: string
@@ -627,6 +639,10 @@ collections:
     widget: number
     value_type: int
     default: 50
+  - name: isVolunteer
+    label: Volunteer rather than a trustee
+    widget: boolean
+    default: false
 - name: documents
   label: Documents - minutes and policies
   label_singular: Document
@@ -648,6 +664,7 @@ collections:
     options:
     - Minutes of meetings
     - Annual General Meeting
+    - Policies
     - Governing documents
   - name: dateLabel
     label: Date shown on the left (e.g. Sept 2026)

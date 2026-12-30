@@ -3,7 +3,9 @@ import { getCollection, render } from 'astro:content';
 import Base from '../layouts/Base.astro';
 import Banner from '../components/Banner.astro';
 import site from '../data/site.json';
-const people = (await getCollection('trustees')).sort((a,b)=>a.data.order-b.data.order);
+const all = (await getCollection('trustees')).sort((a,b)=>a.data.order-b.data.order);
+const people = all.filter(p => !p.data.isVolunteer);
+const volunteers = all.filter(p => p.data.isVolunteer);
 ---
 <Base title="Trustees" description="The trustees of Sidlesham Community Association, the charity that runs Sidlesham Memorial Hall and Recreation Ground." ogImage="/images/rec-group.webp" path="/trustees.html">
   <Banner image="/images/rec-group.webp" heading="Trustees" intro="The volunteers who run the Sidlesham Community Association and look after the Hub." />
@@ -17,11 +19,30 @@ const people = (await getCollection('trustees')).sort((a,b)=>a.data.order-b.data
               <span>
                 {p.data.role}
                 {p.data.phone && <><br><a href={`tel:${p.data.phone.replace(/\s/g,'')}`}>{p.data.phone}</a></>}
+                {p.data.phoneTwo && <><br><a href={`tel:${p.data.phoneTwo.replace(/\s/g,'')}`}>{p.data.phoneTwo}</a></>}
                 {p.data.email && <><br><a href={`mailto:${p.data.email}`}>{p.data.email}</a></>}
               </span>
             </li>
           ))}
         </ul>
+        {volunteers.length > 0 && (
+          <>
+            <h2 style="margin-top:2.5rem">Volunteers</h2>
+            <ul class="people">
+              {volunteers.map(p => (
+                <li>
+                  <strong>{p.data.name}</strong>
+                  <span>
+                    {p.data.role}
+                    {p.data.phone && <><br><a href={`tel:${p.data.phone.replace(/\s/g,'')}`}>{p.data.phone}</a></>}
+                    {p.data.phoneTwo && <><br><a href={`tel:${p.data.phoneTwo.replace(/\s/g,'')}`}>{p.data.phoneTwo}</a></>}
+                    {p.data.email && <><br><a href={`mailto:${p.data.email}`}>{p.data.email}</a></>}
+                  </span>
+                </li>
+              ))}
+            </ul>
+          </>
+        )}
         <h2 style="margin-top:2.5rem">How the SCA is run</h2>
         <p>{site.charityLine} The trustees meet regularly and hold an Annual General Meeting each autumn, to which everyone in the parish is welcome.</p>
         <p>Additional trustees can be co-opted at any time. If you have skills, interests or simply a wish to help the community, please contact the Chair or any trustee.</p>

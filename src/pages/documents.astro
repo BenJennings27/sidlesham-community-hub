@@ -5,7 +5,7 @@ import Banner from '../components/Banner.astro';
 import site from '../data/site.json';
 
 const all = (await getCollection('documents')).sort((a,b)=>a.data.order-b.data.order);
-const groups = ['Minutes of meetings','Annual General Meeting','Governing documents'];
+const groups = ['Minutes of meetings','Annual General Meeting','Policies','Governing documents'];
 ---
 <Base title="Documents" description="Minutes, policies and other documents published by Sidlesham Community Association." path="/documents.html">
   <Banner image="https://www.sidleshammemorialhall.co.uk/optimised/apple-orchard.webp" heading="Documents" intro="Minutes, policies and other papers published by the Association." />

@@ -51,13 +51,15 @@
   "extraSections": [
     {
       "heading": "Clubs who play here",
-      "body": "The pitches are home to Infinity FC, Emsworth Town, Chichester City Girls U14 to U16, and Paulsgrove Athletic U13. Infinity FC also run Inclusive Football for All sessions through the season.\n\nPitch hire, training and floodlight charges are on the [Hire & Rates](/hire.html) page. Refreshments are available from the snack bar for fixtures and training."
+      "body": "The pitches are home to Infinity FC, Emsworth Town, Chichester City Girls U14 to U16, and Paulsgrove Athletic U13. Infinity FC also run Inclusive Football for All sessions through the season.\n\n**Football bookings** are looked after by Mike, one of our volunteers. Email [footballsmrg@gmail.com](mailto:footballsmrg@gmail.com), or call [07963 570792](tel:07963570792) or [07380 995727](tel:07380995727).\n\nPitch hire, training and floodlight charges are on the [Hire & Rates](/hire.html) page. Refreshments are available from the snack bar for fixtures and training."
     },
     {
       "heading": "Fixtures",
-      "body": "Home fixtures are listed and kept up to date by the Parish Council, so there is always one source to check.",
+      "body": "Home fixtures are listed and kept up to date by the Parish Council, so there is always one source to check.\n\nMatch updates, cancellations and photographs are posted on the ground's Instagram account.",
       "buttonLabel": "Football fixtures 2026/27",
-      "buttonUrl": "https://sidleshamparishcouncil.gov.uk/football-fixtures-2026-27/"
+      "buttonUrl": "https://sidleshamparishcouncil.gov.uk/football-fixtures-2026-27/",
+      "buttonTwoLabel": "Football on Instagram",
+      "buttonTwoUrl": "https://www.instagram.com/footballsmrg/"
     },
     {
       "heading": "Inclusive football for all",

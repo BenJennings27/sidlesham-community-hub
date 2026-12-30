@@ -40,7 +40,9 @@ const trustees = defineCollection({
     name: z.string(),
     role: z.string(),
     phone: z.string().optional(),
+    phoneTwo: z.string().optional(),
     email: z.string().optional(),
+    isVolunteer: z.boolean().default(false),
     order: z.number().default(50),
   }),
 });
@@ -49,7 +51,7 @@ const documents = defineCollection({
   loader: glob({ pattern: '**/*.json', base: './src/content/documents' }),
   schema: z.object({
     title: z.string(),
-    group: z.enum(['Minutes of meetings', 'Annual General Meeting', 'Governing documents']),
+    group: z.enum(['Minutes of meetings', 'Annual General Meeting', 'Policies', 'Governing documents']),
     dateLabel: z.string(),
     file: z.string(),
     order: z.number().default(50),

@@ -15,6 +15,7 @@ import p from '../content/pages/recreation-ground.json';
           <h2 style="margin-top:3rem">{s.heading}</h2>
           <Prose text={s.body} />
           {s.buttonLabel && <p><a class="btn btn-outline" href={s.buttonUrl}>{s.buttonLabel}</a></p>}
+          {s.buttonTwoLabel && <p><a class="btn btn-outline" href={s.buttonTwoUrl}>{s.buttonTwoLabel}</a></p>}
         </>
       ))}
     </div>
